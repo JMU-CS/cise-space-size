@@ -119,7 +119,9 @@
                         ]
                     ],
                     "area": 8269.3,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": [
                         "Lower seating level of lecture hall 1301 (also on First Floor)"
@@ -187,7 +189,9 @@
                         ]
                     ],
                     "area": 8341.6,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": [
                         "Lower seating level of lecture hall 1302 (also on First Floor); the Ground Level plan labels this '1301', likely a drafting error"
@@ -443,7 +447,9 @@
                         ]
                     ],
                     "area": 9502.1,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -561,7 +567,9 @@
                         ]
                     ],
                     "area": 7117.6,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -759,7 +767,9 @@
                         ]
                     ],
                     "area": 7007.4,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -913,7 +923,9 @@
                         ]
                     ],
                     "area": 6873.5,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -1071,7 +1083,9 @@
                         ]
                     ],
                     "area": 6231.5,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -1193,7 +1207,9 @@
                         ]
                     ],
                     "area": 5156,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -1331,7 +1347,9 @@
                         ]
                     ],
                     "area": 4544.7,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -1509,7 +1527,9 @@
                         ]
                     ],
                     "area": 4343.1,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -1619,7 +1639,9 @@
                         ]
                     ],
                     "area": 4330.9,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -1733,7 +1755,9 @@
                         ]
                     ],
                     "area": 4189.6,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": [
                         "Separated from 0208A by a partial wall; split along that wall"
@@ -1913,7 +1937,9 @@
                         ]
                     ],
                     "area": 4176.2,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -1999,7 +2025,9 @@
                         ]
                     ],
                     "area": 3878.7,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": [
                         "Open to 0116 through a gap in a partial wall; split along that wall"
@@ -2087,7 +2115,9 @@
                         ]
                     ],
                     "area": 3792.3,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -2185,7 +2215,9 @@
                         ]
                     ],
                     "area": 3094.3,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": [
                         "Separated from 0208 by a partial wall; split along that wall"
@@ -2465,7 +2497,9 @@
                         ]
                     ],
                     "area": 2952.3,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -2571,7 +2605,9 @@
                         ]
                     ],
                     "area": 2667,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -2649,7 +2685,9 @@
                         ]
                     ],
                     "area": 2583,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -2715,7 +2753,9 @@
                         ]
                     ],
                     "area": 2304.5,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -2781,7 +2821,9 @@
                         ]
                     ],
                     "area": 2035.3,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -2839,7 +2881,9 @@
                         ]
                     ],
                     "area": 1661,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -2921,7 +2965,9 @@
                         ]
                     ],
                     "area": 1529.1,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -3003,7 +3049,9 @@
                         ]
                     ],
                     "area": 1485,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -3061,7 +3109,9 @@
                         ]
                     ],
                     "area": 1425.9,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -3235,7 +3285,9 @@
                         ]
                     ],
                     "area": 1306.1,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -3301,7 +3353,9 @@
                         ]
                     ],
                     "area": 1302.7,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -3347,7 +3401,9 @@
                         ]
                     ],
                     "area": 1295.9,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -3409,7 +3465,9 @@
                         ]
                     ],
                     "area": 1218.8,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -3471,7 +3529,9 @@
                         ]
                     ],
                     "area": 1206,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": [
                         "Open to 0008 through a gap in a partial wall; split along that wall"
@@ -3539,7 +3599,9 @@
                         ]
                     ],
                     "area": 1203.5,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -3641,7 +3703,9 @@
                         ]
                     ],
                     "area": 1106.4,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -3683,7 +3747,9 @@
                         ]
                     ],
                     "area": 1101.3,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -3749,7 +3815,9 @@
                         ]
                     ],
                     "area": 1067.7,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -3795,7 +3863,9 @@
                         ]
                     ],
                     "area": 981,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -3837,7 +3907,9 @@
                         ]
                     ],
                     "area": 885.7,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -3891,7 +3963,9 @@
                         ]
                     ],
                     "area": 870.7,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -3977,7 +4051,9 @@
                         ]
                     ],
                     "area": 859.3,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -4027,7 +4103,9 @@
                         ]
                     ],
                     "area": 756.6,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -4133,7 +4211,9 @@
                         ]
                     ],
                     "area": 746.4,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -4255,7 +4335,9 @@
                         ]
                     ],
                     "area": 730,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -4309,7 +4391,9 @@
                         ]
                     ],
                     "area": 727.2,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -4351,7 +4435,9 @@
                         ]
                     ],
                     "area": 720.3,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -4425,7 +4511,9 @@
                         ]
                     ],
                     "area": 715.7,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -4467,7 +4555,9 @@
                         ]
                     ],
                     "area": 678.2,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -4517,7 +4607,9 @@
                         ]
                     ],
                     "area": 674.4,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -4615,7 +4707,9 @@
                         ]
                     ],
                     "area": 663.6,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -4733,7 +4827,9 @@
                         ]
                     ],
                     "area": 662.2,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -4791,7 +4887,9 @@
                         ]
                     ],
                     "area": 584.8,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -4909,7 +5007,9 @@
                         ]
                     ],
                     "area": 582.1,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -4983,7 +5083,9 @@
                         ]
                     ],
                     "area": 561.6,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -5109,7 +5211,9 @@
                         ]
                     ],
                     "area": 561.3,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -5187,7 +5291,9 @@
                         ]
                     ],
                     "area": 542.2,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -5237,7 +5343,9 @@
                         ]
                     ],
                     "area": 535.6,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -5283,7 +5391,9 @@
                         ]
                     ],
                     "area": 492,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -5329,7 +5439,9 @@
                         ]
                     ],
                     "area": 473.2,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -5395,7 +5507,9 @@
                         ]
                     ],
                     "area": 454.6,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -5457,7 +5571,9 @@
                         ]
                     ],
                     "area": 453.7,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -5499,7 +5615,9 @@
                         ]
                     ],
                     "area": 451.7,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -5557,7 +5675,9 @@
                         ]
                     ],
                     "area": 444.1,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -5603,7 +5723,9 @@
                         ]
                     ],
                     "area": 403.5,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -5653,7 +5775,9 @@
                         ]
                     ],
                     "area": 396.9,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -5707,7 +5831,9 @@
                         ]
                     ],
                     "area": 388,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -5793,7 +5919,9 @@
                         ]
                     ],
                     "area": 361.7,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -5855,7 +5983,9 @@
                         ]
                     ],
                     "area": 357.9,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -5909,7 +6039,9 @@
                         ]
                     ],
                     "area": 256.6,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -5963,7 +6095,9 @@
                         ]
                     ],
                     "area": 247,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -6017,7 +6151,9 @@
                         ]
                     ],
                     "area": 245.4,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -6079,7 +6215,9 @@
                         ]
                     ],
                     "area": 235.8,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -6209,7 +6347,9 @@
                         ]
                     ],
                     "area": 192.4,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -6291,7 +6431,9 @@
                         ]
                     ],
                     "area": 187.6,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 }
@@ -6364,7 +6506,9 @@
                         ]
                     ],
                     "area": 526.3,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cs"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -6410,7 +6554,9 @@
                         ]
                     ],
                     "area": 485.5,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cs"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -6472,7 +6618,9 @@
                         ]
                     ],
                     "area": 471.5,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -6518,7 +6666,9 @@
                         ]
                     ],
                     "area": 485.3,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cs"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -6576,7 +6726,9 @@
                         ]
                     ],
                     "area": 477.7,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cs"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -6622,7 +6774,9 @@
                         ]
                     ],
                     "area": 483.2,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cs"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -6684,7 +6838,9 @@
                         ]
                     ],
                     "area": 476.4,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cs"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -6730,7 +6886,9 @@
                         ]
                     ],
                     "area": 483.1,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cs"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -6772,7 +6930,9 @@
                         ]
                     ],
                     "area": 1352.4,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -6818,7 +6978,9 @@
                         ]
                     ],
                     "area": 586.4,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cs"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -6880,7 +7042,9 @@
                         ]
                     ],
                     "area": 475.6,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cs"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -6942,7 +7106,9 @@
                         ]
                     ],
                     "area": 857.6,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cs"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -6996,7 +7162,9 @@
                         ]
                     ],
                     "area": 844.8,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cs"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -7058,7 +7226,9 @@
                         ]
                     ],
                     "area": 607.8,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -7120,7 +7290,9 @@
                         ]
                     ],
                     "area": 1227,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -7162,7 +7334,9 @@
                         ]
                     ],
                     "area": 487.8,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -7204,7 +7378,9 @@
                         ]
                     ],
                     "area": 487.8,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -7262,7 +7438,9 @@
                         ]
                     ],
                     "area": 471.2,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cs"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -7340,7 +7518,9 @@
                         ]
                     ],
                     "area": 550,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -7430,7 +7610,9 @@
                         ]
                     ],
                     "area": 1536,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -7496,7 +7678,9 @@
                         ]
                     ],
                     "area": 1858.2,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -7682,7 +7866,9 @@
                         ]
                     ],
                     "area": 6598,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -7780,7 +7966,9 @@
                         ]
                     ],
                     "area": 8178.4,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -7894,7 +8082,9 @@
                         ]
                     ],
                     "area": 3181.2,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -8060,7 +8250,9 @@
                         ]
                     ],
                     "area": 1887,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -8338,7 +8530,9 @@
                         ]
                     ],
                     "area": 6745.9,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -8512,7 +8706,9 @@
                         ]
                     ],
                     "area": 1969.5,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -8682,7 +8878,9 @@
                         ]
                     ],
                     "area": 1584.9,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -8712,7 +8910,9 @@
                         ]
                     ],
                     "area": 416.5,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": [
                         "Drawn by hand (plan wall has a gap so auto-detection missed it)"
@@ -8772,7 +8972,9 @@
                         ]
                     ],
                     "area": 453.5,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -8830,7 +9032,9 @@
                         ]
                     ],
                     "area": 775.3,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -8876,7 +9080,9 @@
                         ]
                     ],
                     "area": 778.3,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -8922,7 +9128,9 @@
                         ]
                     ],
                     "area": 698.1,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -9160,7 +9368,9 @@
                         ]
                     ],
                     "area": 15234.8,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -9206,7 +9416,9 @@
                         ]
                     ],
                     "area": 529.3,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -9292,7 +9504,9 @@
                         ]
                     ],
                     "area": 3027.4,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -9570,7 +9784,9 @@
                         ]
                     ],
                     "area": 6400,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -9652,7 +9868,9 @@
                         ]
                     ],
                     "area": 1036.3,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -9866,7 +10084,9 @@
                         ]
                     ],
                     "area": 6540.9,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -9920,7 +10140,9 @@
                         ]
                     ],
                     "area": 3104.2,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -9974,7 +10196,9 @@
                         ]
                     ],
                     "area": 3128.9,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -10028,7 +10252,9 @@
                         ]
                     ],
                     "area": 3163,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -10122,7 +10348,9 @@
                         ]
                     ],
                     "area": 6459.3,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -10204,7 +10432,9 @@
                         ]
                     ],
                     "area": 4519.1,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -10266,7 +10496,9 @@
                         ]
                     ],
                     "area": 3236.8,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -10360,7 +10592,9 @@
                         ]
                     ],
                     "area": 3350.5,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -10418,7 +10652,9 @@
                         ]
                     ],
                     "area": 3001.3,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -10536,7 +10772,9 @@
                         ]
                     ],
                     "area": 4486.4,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": [
                         "Single enclosed space labeled both 1030 and 1032 on the plan"
@@ -10608,7 +10846,9 @@
                         ]
                     ],
                     "area": 3118.9,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -10706,7 +10946,9 @@
                         ]
                     ],
                     "area": 2472.6,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -10980,7 +11222,9 @@
                         ]
                     ],
                     "area": 7354.1,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -11022,7 +11266,9 @@
                         ]
                     ],
                     "area": 454.1,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -11064,7 +11310,9 @@
                         ]
                     ],
                     "area": 472.9,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -11138,7 +11386,9 @@
                         ]
                     ],
                     "area": 739,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -11184,7 +11434,9 @@
                         ]
                     ],
                     "area": 524,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -11242,7 +11494,9 @@
                         ]
                     ],
                     "area": 497.6,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -11288,7 +11542,9 @@
                         ]
                     ],
                     "area": 509.3,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -11342,7 +11598,9 @@
                         ]
                     ],
                     "area": 742.9,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -11392,7 +11650,9 @@
                         ]
                     ],
                     "area": 476,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -11442,7 +11702,9 @@
                         ]
                     ],
                     "area": 475.3,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -11484,7 +11746,9 @@
                         ]
                     ],
                     "area": 496.6,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -11534,7 +11798,9 @@
                         ]
                     ],
                     "area": 487.1,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -11596,7 +11862,9 @@
                         ]
                     ],
                     "area": 479.6,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -11638,7 +11906,9 @@
                         ]
                     ],
                     "area": 502.4,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -11700,7 +11970,9 @@
                         ]
                     ],
                     "area": 487.9,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -11746,7 +12018,9 @@
                         ]
                     ],
                     "area": 582.5,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -11788,7 +12062,9 @@
                         ]
                     ],
                     "area": 585.7,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -11838,7 +12114,9 @@
                         ]
                     ],
                     "area": 581.2,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -12080,7 +12358,9 @@
                         ]
                     ],
                     "area": 4285.1,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": [
                         "Open area also labeled 1124 and 1127 on the plan; no walls separate them"
@@ -12124,7 +12404,9 @@
                         ]
                     ],
                     "area": 420.6,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -12210,7 +12492,9 @@
                         ]
                     ],
                     "area": 1231.9,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -12276,7 +12560,9 @@
                         ]
                     ],
                     "area": 1416.6,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -12326,7 +12612,9 @@
                         ]
                     ],
                     "area": 451.9,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -12380,7 +12668,9 @@
                         ]
                     ],
                     "area": 437.1,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -12442,7 +12732,9 @@
                         ]
                     ],
                     "area": 1418.7,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -12492,7 +12784,9 @@
                         ]
                     ],
                     "area": 1363.1,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -12534,7 +12828,9 @@
                         ]
                     ],
                     "area": 420.4,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -12580,7 +12876,9 @@
                         ]
                     ],
                     "area": 596.5,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -12622,7 +12920,9 @@
                         ]
                     ],
                     "area": 597.3,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -12668,7 +12968,9 @@
                         ]
                     ],
                     "area": 601.8,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -12726,7 +13028,9 @@
                         ]
                     ],
                     "area": 490.2,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -12816,7 +13120,9 @@
                         ]
                     ],
                     "area": 1039.4,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -13038,7 +13344,9 @@
                         ]
                     ],
                     "area": 12221,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -13104,7 +13412,9 @@
                         ]
                     ],
                     "area": 1995.5,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -13210,7 +13520,9 @@
                         ]
                     ],
                     "area": 3196.8,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -13268,7 +13580,9 @@
                         ]
                     ],
                     "area": 3510.4,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -13342,7 +13656,9 @@
                         ]
                     ],
                     "area": 4685.1,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -13396,7 +13712,9 @@
                         ]
                     ],
                     "area": 487,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -13458,7 +13776,9 @@
                         ]
                     ],
                     "area": 975.7,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -13572,7 +13892,9 @@
                         ]
                     ],
                     "area": 3129.5,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -13666,7 +13988,9 @@
                         ]
                     ],
                     "area": 4260.2,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -13752,7 +14076,9 @@
                         ]
                     ],
                     "area": 5189,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -13846,7 +14172,9 @@
                         ]
                     ],
                     "area": 5067.8,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -13908,7 +14236,9 @@
                         ]
                     ],
                     "area": 11240.3,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -13966,7 +14296,9 @@
                         ]
                     ],
                     "area": 13377.8,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -14012,7 +14344,9 @@
                         ]
                     ],
                     "area": 516.9,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -14054,7 +14388,9 @@
                         ]
                     ],
                     "area": 481.3,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -14096,7 +14432,9 @@
                         ]
                     ],
                     "area": 462.1,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -14142,7 +14480,9 @@
                         ]
                     ],
                     "area": 3026.9,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -14188,7 +14528,9 @@
                         ]
                     ],
                     "area": 2994.1,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -14242,7 +14584,9 @@
                         ]
                     ],
                     "area": 1081.8,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -14404,7 +14748,9 @@
                         ]
                     ],
                     "area": 890.6,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -14498,7 +14844,9 @@
                         ]
                     ],
                     "area": 874.1,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -14540,7 +14888,9 @@
                         ]
                     ],
                     "area": 780.9,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -14670,7 +15020,9 @@
                         ]
                     ],
                     "area": 767.7,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -14716,7 +15068,9 @@
                         ]
                     ],
                     "area": 681.7,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -14854,7 +15208,9 @@
                         ]
                     ],
                     "area": 678.5,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -15008,7 +15364,9 @@
                         ]
                     ],
                     "area": 677.2,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -15138,7 +15496,9 @@
                         ]
                     ],
                     "area": 673.8,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -15268,7 +15628,9 @@
                         ]
                     ],
                     "area": 661.1,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -15310,7 +15672,9 @@
                         ]
                     ],
                     "area": 606.8,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -15356,7 +15720,9 @@
                         ]
                     ],
                     "area": 585,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -15402,7 +15768,9 @@
                         ]
                     ],
                     "area": 496.8,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -15448,7 +15816,9 @@
                         ]
                     ],
                     "area": 484.6,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -15510,7 +15880,9 @@
                         ]
                     ],
                     "area": 472.2,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -15576,7 +15948,9 @@
                         ]
                     ],
                     "area": 397.6,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -15618,7 +15992,9 @@
                         ]
                     ],
                     "area": 379.1,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -15664,7 +16040,9 @@
                         ]
                     ],
                     "area": 377.6,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -15706,7 +16084,9 @@
                         ]
                     ],
                     "area": 377.2,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -15784,7 +16164,9 @@
                         ]
                     ],
                     "area": 373.1,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -15850,7 +16232,9 @@
                         ]
                     ],
                     "area": 357.5,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -15908,7 +16292,9 @@
                         ]
                     ],
                     "area": 350.8,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -15958,7 +16344,9 @@
                         ]
                     ],
                     "area": 347.2,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -16008,7 +16396,9 @@
                         ]
                     ],
                     "area": 345.2,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -16074,7 +16464,9 @@
                         ]
                     ],
                     "area": 309.8,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -16124,7 +16516,9 @@
                         ]
                     ],
                     "area": 259.6,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -16178,7 +16572,9 @@
                         ]
                     ],
                     "area": 115.5,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -16248,7 +16644,9 @@
                         ]
                     ],
                     "area": 100.1,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 }
@@ -16641,7 +17039,9 @@
                         ]
                     ],
                     "area": 407.6,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [
                         "machine"
                     ],
@@ -17349,7 +17749,9 @@
                         ]
                     ],
                     "area": 1567.1,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -17407,7 +17809,9 @@
                         ]
                     ],
                     "area": 1900,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -17601,7 +18005,9 @@
                         ]
                     ],
                     "area": 6655.1,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -17847,7 +18253,9 @@
                         ]
                     ],
                     "area": 6798.3,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -17901,7 +18309,9 @@
                         ]
                     ],
                     "area": 1774.4,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": [
                         "Separated from N236B by a partial wall; split along that wall"
@@ -18425,7 +18835,9 @@
                         ]
                     ],
                     "area": 1555.8,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [
                         "machine"
                     ],
@@ -18897,7 +19309,9 @@
                         ]
                     ],
                     "area": 9728.2,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -19015,7 +19429,9 @@
                         ]
                     ],
                     "area": 1176.9,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cs"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -19073,7 +19489,9 @@
                         ]
                     ],
                     "area": 511,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cs"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -19119,7 +19537,9 @@
                         ]
                     ],
                     "area": 498.1,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cs"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -19161,7 +19581,9 @@
                         ]
                     ],
                     "area": 498.9,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cs"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -19191,7 +19613,9 @@
                         ]
                     ],
                     "area": 124.2,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": [
                         "Drawn by hand (too small for auto-detection)"
@@ -19467,7 +19891,9 @@
                         ]
                     ],
                     "area": 5460.1,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": [
                         "Includes the area labeled 2004 on the plan (no wall between them)"
@@ -19551,7 +19977,9 @@
                         ]
                     ],
                     "area": 3240,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -19729,7 +20157,9 @@
                         ]
                     ],
                     "area": 1812.6,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -19795,7 +20225,9 @@
                         ]
                     ],
                     "area": 3107.9,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -19901,7 +20333,9 @@
                         ]
                     ],
                     "area": 5727.7,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -19947,7 +20381,9 @@
                         ]
                     ],
                     "area": 342.3,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -20009,7 +20445,9 @@
                         ]
                     ],
                     "area": 1038.3,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -20071,7 +20509,9 @@
                         ]
                     ],
                     "area": 4888.9,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -20149,7 +20589,9 @@
                         ]
                     ],
                     "area": 3151.3,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -20215,7 +20657,9 @@
                         ]
                     ],
                     "area": 2269,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -20265,7 +20709,9 @@
                         ]
                     ],
                     "area": 349.6,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -20307,7 +20753,9 @@
                         ]
                     ],
                     "area": 612.5,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -20357,7 +20805,9 @@
                         ]
                     ],
                     "area": 348.7,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -20451,7 +20901,9 @@
                         ]
                     ],
                     "area": 5399.2,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -20553,7 +21005,9 @@
                         ]
                     ],
                     "area": 4270.3,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -20687,7 +21141,9 @@
                         ]
                     ],
                     "area": 3144.3,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -20753,7 +21209,9 @@
                         ]
                     ],
                     "area": 451.8,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -20835,7 +21293,9 @@
                         ]
                     ],
                     "area": 3163.2,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -20933,7 +21393,9 @@
                         ]
                     ],
                     "area": 4604.4,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -21035,7 +21497,9 @@
                         ]
                     ],
                     "area": 3248.2,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -21121,7 +21585,9 @@
                         ]
                     ],
                     "area": 3311.7,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -21163,7 +21629,9 @@
                         ]
                     ],
                     "area": 462.4,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -21205,7 +21673,9 @@
                         ]
                     ],
                     "area": 477,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -21279,7 +21749,9 @@
                         ]
                     ],
                     "area": 753,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -21345,7 +21817,9 @@
                         ]
                     ],
                     "area": 1107.4,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -21391,7 +21865,9 @@
                         ]
                     ],
                     "area": 518.8,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -21445,7 +21921,9 @@
                         ]
                     ],
                     "area": 754.9,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -21495,7 +21973,9 @@
                         ]
                     ],
                     "area": 488.5,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -21545,7 +22025,9 @@
                         ]
                     ],
                     "area": 486.5,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -21587,7 +22069,9 @@
                         ]
                     ],
                     "area": 503.1,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -21637,7 +22121,9 @@
                         ]
                     ],
                     "area": 496.1,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -21699,7 +22185,9 @@
                         ]
                     ],
                     "area": 490.3,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -21741,7 +22229,9 @@
                         ]
                     ],
                     "area": 513.2,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -21803,7 +22293,9 @@
                         ]
                     ],
                     "area": 493.2,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -21849,7 +22341,9 @@
                         ]
                     ],
                     "area": 591.4,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -21891,7 +22385,9 @@
                         ]
                     ],
                     "area": 595.4,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -21945,7 +22441,9 @@
                         ]
                     ],
                     "area": 589.4,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -22015,7 +22513,9 @@
                         ]
                     ],
                     "area": 803.4,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -22081,7 +22581,9 @@
                         ]
                     ],
                     "area": 826.4,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -22131,7 +22633,9 @@
                         ]
                     ],
                     "area": 531.9,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -22181,7 +22685,9 @@
                         ]
                     ],
                     "area": 822.3,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -22279,7 +22785,9 @@
                         ]
                     ],
                     "area": 1721.5,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -22333,7 +22841,9 @@
                         ]
                     ],
                     "area": 819.3,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -22391,7 +22901,9 @@
                         ]
                     ],
                     "area": 513.7,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -22453,7 +22965,9 @@
                         ]
                     ],
                     "area": 407.5,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -22515,7 +23029,9 @@
                         ]
                     ],
                     "area": 1342.5,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -22561,7 +23077,9 @@
                         ]
                     ],
                     "area": 599.8,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -22603,7 +23121,9 @@
                         ]
                     ],
                     "area": 607.8,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -22649,7 +23169,9 @@
                         ]
                     ],
                     "area": 612.3,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -22707,7 +23229,9 @@
                         ]
                     ],
                     "area": 492.8,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -22753,7 +23277,9 @@
                         ]
                     ],
                     "area": 510.6,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -22811,7 +23337,9 @@
                         ]
                     ],
                     "area": 489.2,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -22861,7 +23389,9 @@
                         ]
                     ],
                     "area": 1250.8,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -22911,7 +23441,9 @@
                         ]
                     ],
                     "area": 496,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -22989,7 +23521,9 @@
                         ]
                     ],
                     "area": 1676.6,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -23031,7 +23565,9 @@
                         ]
                     ],
                     "area": 500.4,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -23081,7 +23617,9 @@
                         ]
                     ],
                     "area": 486.9,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -23131,7 +23669,9 @@
                         ]
                     ],
                     "area": 485.5,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -23181,7 +23721,9 @@
                         ]
                     ],
                     "area": 749.5,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -23223,7 +23765,9 @@
                         ]
                     ],
                     "area": 516.3,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -23285,7 +23829,9 @@
                         ]
                     ],
                     "area": 500.7,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -23327,7 +23873,9 @@
                         ]
                     ],
                     "area": 530.9,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -23385,7 +23933,9 @@
                         ]
                     ],
                     "area": 488.9,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -23427,7 +23977,9 @@
                         ]
                     ],
                     "area": 479.1,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -23477,7 +24029,9 @@
                         ]
                     ],
                     "area": 551.2,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -23519,7 +24073,9 @@
                         ]
                     ],
                     "area": 513.6,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -23561,7 +24117,9 @@
                         ]
                     ],
                     "area": 505.8,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -23615,7 +24173,9 @@
                         ]
                     ],
                     "area": 465.7,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -23681,7 +24241,9 @@
                         ]
                     ],
                     "area": 2020,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -23783,7 +24345,9 @@
                         ]
                     ],
                     "area": 3236.1,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -23829,7 +24393,9 @@
                         ]
                     ],
                     "area": 3402.8,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -23975,7 +24541,9 @@
                         ]
                     ],
                     "area": 495,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -24041,7 +24609,9 @@
                         ]
                     ],
                     "area": 899.7,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -24155,7 +24725,9 @@
                         ]
                     ],
                     "area": 3172.5,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -24249,7 +24821,9 @@
                         ]
                     ],
                     "area": 4314.5,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -24471,7 +25045,9 @@
                         ]
                     ],
                     "area": 5299.4,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -25289,7 +25865,9 @@
                         ]
                     ],
                     "area": 30210.5,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -25359,7 +25937,9 @@
                         ]
                     ],
                     "area": 3085.7,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -25405,7 +25985,9 @@
                         ]
                     ],
                     "area": 3974.3,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": [
                         "Separated from 242 by a partial wall; split along that wall"
@@ -25437,7 +26019,9 @@
                         ]
                     ],
                     "area": 3107,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -25467,7 +26051,9 @@
                         ]
                     ],
                     "area": 3094,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -25517,7 +26103,9 @@
                         ]
                     ],
                     "area": 1097.2,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [
                         "machine"
                     ],
@@ -25565,7 +26153,9 @@
                         ]
                     ],
                     "area": 951.6,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -25611,7 +26201,9 @@
                         ]
                     ],
                     "area": 932.3,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -25777,7 +26369,9 @@
                         ]
                     ],
                     "area": 897.7,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -25875,7 +26469,9 @@
                         ]
                     ],
                     "area": 822.9,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -26005,7 +26601,9 @@
                         ]
                     ],
                     "area": 785.2,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -26163,7 +26761,9 @@
                         ]
                     ],
                     "area": 676.5,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -26217,7 +26817,9 @@
                         ]
                     ],
                     "area": 672.3,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -26347,7 +26949,9 @@
                         ]
                     ],
                     "area": 666.3,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -26393,7 +26997,9 @@
                         ]
                     ],
                     "area": 587.4,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -26515,7 +27121,9 @@
                         ]
                     ],
                     "area": 562,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -26633,7 +27241,9 @@
                         ]
                     ],
                     "area": 552.1,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -26785,7 +27395,9 @@
                         ]
                     ],
                     "area": 480,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": [
                         "Drawn by hand (hatched on the plan)"
@@ -26903,7 +27515,9 @@
                         ]
                     ],
                     "area": 455.3,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -26957,7 +27571,9 @@
                         ]
                     ],
                     "area": 405.4,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [
                         "machine"
                     ],
@@ -27001,7 +27617,9 @@
                         ]
                     ],
                     "area": 387.3,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -27043,7 +27661,9 @@
                         ]
                     ],
                     "area": 386,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -27121,7 +27741,9 @@
                         ]
                     ],
                     "area": 380.8,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -27167,7 +27789,9 @@
                         ]
                     ],
                     "area": 376.4,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [
                         "machine"
                     ],
@@ -27219,7 +27843,9 @@
                         ]
                     ],
                     "area": 359.6,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -27321,7 +27947,9 @@
                         ]
                     ],
                     "area": 287.4,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -27359,7 +27987,9 @@
                         ]
                     ],
                     "area": 201.1,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -27389,7 +28019,9 @@
                         ]
                     ],
                     "area": 193.8,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -27419,7 +28051,9 @@
                         ]
                     ],
                     "area": 131.7,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": [
                         "Drawn by hand (too small for auto-detection)"
@@ -27490,7 +28124,9 @@
                         ]
                     ],
                     "area": 527.8,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -27536,7 +28172,9 @@
                         ]
                     ],
                     "area": 475.1,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -27598,7 +28236,9 @@
                         ]
                     ],
                     "area": 469.1,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -27644,7 +28284,9 @@
                         ]
                     ],
                     "area": 482.9,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -27706,7 +28348,9 @@
                         ]
                     ],
                     "area": 473.7,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -27752,7 +28396,9 @@
                         ]
                     ],
                     "area": 475.5,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -27810,7 +28456,9 @@
                         ]
                     ],
                     "area": 714.3,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -27856,7 +28504,9 @@
                         ]
                     ],
                     "area": 596,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -27918,7 +28568,9 @@
                         ]
                     ],
                     "area": 474.1,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -27964,7 +28616,9 @@
                         ]
                     ],
                     "area": 482.7,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -28026,7 +28680,9 @@
                         ]
                     ],
                     "area": 586.7,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -28072,7 +28728,9 @@
                         ]
                     ],
                     "area": 554.6,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -28134,7 +28792,9 @@
                         ]
                     ],
                     "area": 473.6,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -28196,7 +28856,9 @@
                         ]
                     ],
                     "area": 854.2,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -28250,7 +28912,9 @@
                         ]
                     ],
                     "area": 847.5,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -28312,7 +28976,9 @@
                         ]
                     ],
                     "area": 600.5,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -28366,7 +29032,9 @@
                         ]
                     ],
                     "area": 568.2,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -28412,7 +29080,9 @@
                         ]
                     ],
                     "area": 486.2,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -28454,7 +29124,9 @@
                         ]
                     ],
                     "area": 481.5,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -28516,7 +29188,9 @@
                         ]
                     ],
                     "area": 474.9,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -28594,7 +29268,9 @@
                         ]
                     ],
                     "area": 1547.4,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -28676,7 +29352,9 @@
                         ]
                     ],
                     "area": 1898.1,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -28902,7 +29580,9 @@
                         ]
                     ],
                     "area": 6564.9,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -28984,7 +29664,9 @@
                         ]
                     ],
                     "area": 4054.2,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -29066,7 +29748,9 @@
                         ]
                     ],
                     "area": 4051.2,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -29272,7 +29956,9 @@
                         ]
                     ],
                     "area": 6699.9,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -29374,7 +30060,9 @@
                         ]
                     ],
                     "area": 1971.6,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -29464,7 +30152,9 @@
                         ]
                     ],
                     "area": 4057.9,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -29666,7 +30356,9 @@
                         ]
                     ],
                     "area": 6776.1,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -29760,7 +30452,9 @@
                         ]
                     ],
                     "area": 4120.5,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -29826,7 +30520,9 @@
                         ]
                     ],
                     "area": 4117.9,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -29912,7 +30608,9 @@
                         ]
                     ],
                     "area": 1536.5,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -29982,7 +30680,9 @@
                         ]
                     ],
                     "area": 858.7,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -30028,7 +30728,9 @@
                         ]
                     ],
                     "area": 872.2,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -30074,7 +30776,9 @@
                         ]
                     ],
                     "area": 642.8,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -30128,7 +30832,9 @@
                         ]
                     ],
                     "area": 796.2,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -30174,7 +30880,9 @@
                         ]
                     ],
                     "area": 643.7,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -30224,7 +30932,9 @@
                         ]
                     ],
                     "area": 679.6,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -30278,7 +30988,9 @@
                         ]
                     ],
                     "area": 725.1,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -30328,7 +31040,9 @@
                         ]
                     ],
                     "area": 711,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -30382,7 +31096,9 @@
                         ]
                     ],
                     "area": 1030.9,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -30440,7 +31156,9 @@
                         ]
                     ],
                     "area": 783.4,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": [
                         "Split from 364A along the wall between them"
@@ -30484,7 +31202,9 @@
                         ]
                     ],
                     "area": 614.9,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -30542,7 +31262,9 @@
                         ]
                     ],
                     "area": 550.9,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -30620,7 +31342,9 @@
                         ]
                     ],
                     "area": 536.9,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -30698,7 +31422,9 @@
                         ]
                     ],
                     "area": 993,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -30752,7 +31478,9 @@
                         ]
                     ],
                     "area": 1475.2,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -30818,7 +31546,9 @@
                         ]
                     ],
                     "area": 1136.5,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -30876,7 +31606,9 @@
                         ]
                     ],
                     "area": 569,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -30926,7 +31658,9 @@
                         ]
                     ],
                     "area": 557.3,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -31024,7 +31758,9 @@
                         ]
                     ],
                     "area": 1895.7,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -31062,7 +31798,9 @@
                         ]
                     ],
                     "area": 169.2,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -31120,7 +31858,9 @@
                         ]
                     ],
                     "area": 361,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -31174,7 +31914,9 @@
                         ]
                     ],
                     "area": 241,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -31220,7 +31962,9 @@
                         ]
                     ],
                     "area": 305.5,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -31442,7 +32186,9 @@
                         ]
                     ],
                     "area": 4853.5,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -32636,7 +33382,9 @@
                         ]
                     ],
                     "area": 21737.3,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": [
                         "Upper seating level of lecture hall 2301 (also on Second Floor)"
@@ -32808,7 +33556,9 @@
                         ]
                     ],
                     "area": 11986.7,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -32922,7 +33672,9 @@
                         ]
                     ],
                     "area": 8033,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -33040,7 +33792,9 @@
                         ]
                     ],
                     "area": 5931.5,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -33162,7 +33916,9 @@
                         ]
                     ],
                     "area": 3902.5,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -33252,7 +34008,9 @@
                         ]
                     ],
                     "area": 826,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -33326,7 +34084,9 @@
                         ]
                     ],
                     "area": 861,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -33396,7 +34156,9 @@
                         ]
                     ],
                     "area": 1835.6,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -33582,7 +34344,9 @@
                         ]
                     ],
                     "area": 3849.8,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -33684,7 +34448,9 @@
                         ]
                     ],
                     "area": 4598,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -33750,7 +34516,9 @@
                         ]
                     ],
                     "area": 1075.5,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -33820,7 +34588,9 @@
                         ]
                     ],
                     "area": 3136.4,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -33878,7 +34648,9 @@
                         ]
                     ],
                     "area": 2147.7,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -33924,7 +34696,9 @@
                         ]
                     ],
                     "area": 303.5,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -34110,7 +34884,9 @@
                         ]
                     ],
                     "area": 4930.3,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -34184,7 +34960,9 @@
                         ]
                     ],
                     "area": 1484.6,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -34318,7 +35096,9 @@
                         ]
                     ],
                     "area": 8192.3,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -34380,7 +35160,9 @@
                         ]
                     ],
                     "area": 2543.9,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -34442,7 +35224,9 @@
                         ]
                     ],
                     "area": 477.9,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -34484,7 +35268,9 @@
                         ]
                     ],
                     "area": 496.3,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -34542,7 +35328,9 @@
                         ]
                     ],
                     "area": 489.7,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -34624,7 +35412,9 @@
                         ]
                     ],
                     "area": 1707,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -34674,7 +35464,9 @@
                         ]
                     ],
                     "area": 538.2,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -34944,7 +35736,9 @@
                         ]
                     ],
                     "area": 3589.8,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": [
                         "Open area that also includes the spaces labeled 3126 and 3129 on the plan"
@@ -35000,7 +35794,9 @@
                         ]
                     ],
                     "area": 508,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -35050,7 +35846,9 @@
                         ]
                     ],
                     "area": 503.9,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -35100,7 +35898,9 @@
                         ]
                     ],
                     "area": 520.6,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -35150,7 +35950,9 @@
                         ]
                     ],
                     "area": 806.5,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -35260,7 +36062,9 @@
                         ]
                     ],
                     "area": 1672.5,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -35322,7 +36126,9 @@
                         ]
                     ],
                     "area": 639.1,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -35384,7 +36190,9 @@
                         ]
                     ],
                     "area": 633.8,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -35434,7 +36242,9 @@
                         ]
                     ],
                     "area": 537.8,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -35476,7 +36286,9 @@
                         ]
                     ],
                     "area": 537.7,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -35530,7 +36342,9 @@
                         ]
                     ],
                     "area": 538.5,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -35580,7 +36394,9 @@
                         ]
                     ],
                     "area": 2003,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -35638,7 +36454,9 @@
                         ]
                     ],
                     "area": 492,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -35684,7 +36502,9 @@
                         ]
                     ],
                     "area": 498.6,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -35742,7 +36562,9 @@
                         ]
                     ],
                     "area": 481.6,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -35792,7 +36614,9 @@
                         ]
                     ],
                     "area": 486.8,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -35854,7 +36678,9 @@
                         ]
                     ],
                     "area": 570.8,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -35896,7 +36722,9 @@
                         ]
                     ],
                     "area": 490.8,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -35946,7 +36774,9 @@
                         ]
                     ],
                     "area": 475,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -35996,7 +36826,9 @@
                         ]
                     ],
                     "area": 479.6,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -36046,7 +36878,9 @@
                         ]
                     ],
                     "area": 736.1,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -36088,7 +36922,9 @@
                         ]
                     ],
                     "area": 509.4,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -36150,7 +36986,9 @@
                         ]
                     ],
                     "area": 497.3,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -36192,7 +37030,9 @@
                         ]
                     ],
                     "area": 523.3,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -36250,7 +37090,9 @@
                         ]
                     ],
                     "area": 478.3,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -36292,7 +37134,9 @@
                         ]
                     ],
                     "area": 463.6,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -36342,7 +37186,9 @@
                         ]
                     ],
                     "area": 546.3,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -36384,7 +37230,9 @@
                         ]
                     ],
                     "area": 500.2,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -36426,7 +37274,9 @@
                         ]
                     ],
                     "area": 500.6,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -36480,7 +37330,9 @@
                         ]
                     ],
                     "area": 455.9,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -36522,7 +37374,9 @@
                         ]
                     ],
                     "area": 643.4,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -36588,7 +37442,9 @@
                         ]
                     ],
                     "area": 2532.9,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -36650,7 +37506,9 @@
                         ]
                     ],
                     "area": 1872.3,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -36700,7 +37558,9 @@
                         ]
                     ],
                     "area": 514.8,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -36750,7 +37610,9 @@
                         ]
                     ],
                     "area": 1007.9,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -36792,7 +37654,9 @@
                         ]
                     ],
                     "area": 496.8,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -36858,7 +37722,9 @@
                         ]
                     ],
                     "area": 644.3,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -37392,7 +38258,9 @@
                         ]
                     ],
                     "area": 11819.9,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": [
                         "Corridor-like loop that also includes the open areas labeled 3232 and 3234 on the plan"
@@ -37436,7 +38304,9 @@
                         ]
                     ],
                     "area": 495.5,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -37478,7 +38348,9 @@
                         ]
                     ],
                     "area": 939.6,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -37520,7 +38392,9 @@
                         ]
                     ],
                     "area": 481.4,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -37562,7 +38436,9 @@
                         ]
                     ],
                     "area": 470.2,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -37648,7 +38524,9 @@
                         ]
                     ],
                     "area": 996.9,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -37690,7 +38568,9 @@
                         ]
                     ],
                     "area": 507.1,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -37732,7 +38612,9 @@
                         ]
                     ],
                     "area": 503.1,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -37782,7 +38664,9 @@
                         ]
                     ],
                     "area": 221.7,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -37832,7 +38716,9 @@
                         ]
                     ],
                     "area": 503.9,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -37894,7 +38780,9 @@
                         ]
                     ],
                     "area": 1442.4,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -37944,7 +38832,9 @@
                         ]
                     ],
                     "area": 500.7,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -37986,7 +38876,9 @@
                         ]
                     ],
                     "area": 524.8,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -38028,7 +38920,9 @@
                         ]
                     ],
                     "area": 524.6,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -38078,7 +38972,9 @@
                         ]
                     ],
                     "area": 501.4,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -38128,7 +39024,9 @@
                         ]
                     ],
                     "area": 495.4,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -38170,7 +39068,9 @@
                         ]
                     ],
                     "area": 506.3,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -38220,7 +39120,9 @@
                         ]
                     ],
                     "area": 1126.5,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -38266,7 +39168,9 @@
                         ]
                     ],
                     "area": 556.4,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -38316,7 +39220,9 @@
                         ]
                     ],
                     "area": 508.4,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -38450,7 +39356,9 @@
                         ]
                     ],
                     "area": 4020.2,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -39044,7 +39952,9 @@
                         ]
                     ],
                     "area": 5001.9,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": [
                         "Corridor"
@@ -39420,7 +40330,9 @@
                         ]
                     ],
                     "area": 3546.8,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": [
                         "Corridor"
@@ -39452,7 +40364,9 @@
                         ]
                     ],
                     "area": 3204,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": [
                         "Drawn by hand (split by an internal box)"
@@ -39484,7 +40398,9 @@
                         ]
                     ],
                     "area": 2580.2,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": [
                         "Drawn by hand (split by an internal box)"
@@ -39536,7 +40452,9 @@
                         ]
                     ],
                     "area": 1084.1,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -39566,7 +40484,9 @@
                         ]
                     ],
                     "area": 993.6,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": [
                         "Drawn by hand (stair; broken up by stair lines)"
@@ -39738,7 +40658,9 @@
                         ]
                     ],
                     "area": 882.5,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -39780,7 +40702,9 @@
                         ]
                     ],
                     "area": 845.5,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -39910,7 +40834,9 @@
                         ]
                     ],
                     "area": 766,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -39960,7 +40886,9 @@
                         ]
                     ],
                     "area": 697.7,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -40106,7 +41034,9 @@
                         ]
                     ],
                     "area": 671.1,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -40236,7 +41166,9 @@
                         ]
                     ],
                     "area": 654.1,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -40358,7 +41290,9 @@
                         ]
                     ],
                     "area": 529.4,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -40484,7 +41418,9 @@
                         ]
                     ],
                     "area": 492.7,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -40530,7 +41466,9 @@
                         ]
                     ],
                     "area": 423.6,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -40564,7 +41502,9 @@
                         ]
                     ],
                     "area": 404.1,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": [
                         "Split from 364 along the wall between them"
@@ -40608,7 +41548,9 @@
                         ]
                     ],
                     "area": 382.1,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -40654,7 +41596,9 @@
                         ]
                     ],
                     "area": 380.4,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -40696,7 +41640,9 @@
                         ]
                     ],
                     "area": 379.5,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -40742,7 +41688,9 @@
                         ]
                     ],
                     "area": 375.3,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -40820,7 +41768,9 @@
                         ]
                     ],
                     "area": 373.1,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -40866,7 +41816,9 @@
                         ]
                     ],
                     "area": 312.7,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -40920,7 +41872,9 @@
                         ]
                     ],
                     "area": 287.2,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -40982,7 +41936,9 @@
                         ]
                     ],
                     "area": 286,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -41012,7 +41968,9 @@
                         ]
                     ],
                     "area": 207.4,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": [
                         "Drawn by hand (too small for auto-detection)"
@@ -41084,7 +42042,9 @@
                         ]
                     ],
                     "area": 147.7,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
@@ -41174,7 +42134,9 @@
                         ]
                     ],
                     "area": 121.9,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": [
                         "Second, smaller space also labeled 3201 on the plan (next to 3M05)"
@@ -41206,7 +42168,9 @@
                         ]
                     ],
                     "area": 104.2,
-                    "stewards": ["cise"],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": [
                         "Drawn by hand (too small for auto-detection)"
