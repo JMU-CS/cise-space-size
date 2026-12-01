@@ -28,13 +28,22 @@ Signing in only proves who the user is: it asks for no permissions, so GitHub sh
 3. **Install the app** (Install App → the organization → **Only select repositories** → `cise-space-size`).
 4. Set `github.upstream` in `public/assets/config.json`, e.g. `"JMU-CS/cise-space-size"`.
 5. **Local development**: copy `.env.example` to `.env.development.local` and fill it in. Restart `npm run dev`.
-6. **Deployment**: fill in the `[vars]` in `server/wrangler.toml`, then
-   ```sh
-   npx wrangler deploy --config server/wrangler.toml
-   npx wrangler secret put GITHUB_CLIENT_SECRET --config server/wrangler.toml
-   npx wrangler secret put GITHUB_APP_PRIVATE_KEY --config server/wrangler.toml < path/to/app.private-key.pem
-   ```
-   The worker is routed at `cise.mhciael.com/api/*`, so the app needs no extra settings beyond `VITE_GITHUB_CLIENT_ID` at build time. (If the worker lives on another origin, set `ALLOWED_ORIGIN` on it and `VITE_API_BASE` in the build.)
+6. **Deployment**: the frontend and the backend are deployed separately.
+   - **Frontend (GitHub Pages)**: `.github/workflows/pages.yml` builds the app and publishes it on every push to `main`, so merged pull requests go live within a few minutes. In the repository settings, set Pages → Source to **GitHub Actions**, and add the Actions variable `VITE_GITHUB_CLIENT_ID` (and `VITE_API_BASE` if the backend isn't at `https://cise-api.mhciael.com`). `public/CNAME` sets the custom domain, which needs a DNS `CNAME` record pointing `cise.mhciael.com` at `jmu-cs.github.io`.
+   - **Backend (Docker)**: the `Dockerfile` runs `server/bun-server.ts`, which serves `/api/*` with the same code as the worker (it also serves the built app, so one container can host everything). Run it with `GITHUB_CLIENT_ID`, `GITHUB_CLIENT_SECRET`, `GITHUB_APP_ID`, `GITHUB_APP_PRIVATE_KEY_FILE` (or `GITHUB_APP_PRIVATE_KEY`) and `ALLOWED_ORIGIN=https://cise.mhciael.com`, behind a reverse proxy with HTTPS at `cise-api.mhciael.com`. For example:
+     ```sh
+     docker build -t cise-space-size .
+     docker run -p 8080:8080 --env-file .env -e ALLOWED_ORIGIN=https://cise.mhciael.com \
+       -e GITHUB_APP_PRIVATE_KEY_FILE=/key.pem -v "$PWD/app.private-key.pem:/key.pem:ro" cise-space-size
+     ```
+     Saves can be up to 50 MB, so allow request bodies that large in the proxy.
+   - **Alternatively, a Cloudflare Worker**: fill in the `[vars]` in `server/wrangler.toml`, then
+     ```sh
+     npx wrangler deploy --config server/wrangler.toml
+     npx wrangler secret put GITHUB_CLIENT_SECRET --config server/wrangler.toml
+     npx wrangler secret put GITHUB_APP_PRIVATE_KEY --config server/wrangler.toml < path/to/app.private-key.pem
+     ```
+     Routed on the app's own domain at `/api/*`, the app needs no extra settings beyond `VITE_GITHUB_CLIENT_ID` at build time. On another origin, set `ALLOWED_ORIGIN` on it and `VITE_API_BASE` in the build.
 
 Anyone with a GitHub account can propose changes; set `ALLOWED_USERS` (comma-separated logins) on the server to limit who can. Proposals can touch any file in the repository but only ever land on `edits/<login>` branches, so nothing reaches the default branch without a maintainer merging a pull request. The app has no Workflows permission, so GitHub rejects changes to `.github/workflows`.
 
