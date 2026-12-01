@@ -1,0 +1,87 @@
+{
+    "floors": {
+        "0": {
+            "id": "0",
+            "title": "Ground Floor",
+            "href": "assets/jpg-src/GroundLevel.jpg"
+        },
+        "1": {
+            "id": "1",
+            "title": "First Floor",
+            "href": "assets/jpg-src/FirstFloor.jpg"
+        },
+        "2": {
+            "id": "2",
+            "title": "Second Floor",
+            "href": "assets/jpg-src/SecondFloor.jpg"
+        },
+        "3": {
+            "id": "3",
+            "title": "Third Floor",
+            "href": "assets/jpg-src/ThirdFloor.jpg"
+        }
+    },
+    "stewards": {
+        "cise": {
+            "id": "cise",
+            "title": "CISE",
+            "href": "https://www.jmu.edu/cise/"
+        },
+        "cs": {
+            "id": "cs",
+            "title": "CS",
+            "href": "https://www.jmu.edu/cs/"
+        },
+        "engr": {
+            "id": "engr",
+            "title": "Engineering",
+            "href": "https://www.jmu.edu/engineering"
+        },
+        "sis": {
+            "id": "sis",
+            "title": "SIS",
+            "href": "https://www.jmu.edu/sis"
+        }
+    },
+    "labels": {
+        "office": {
+            "id": "office",
+            "title": "Office"
+        },
+        "classroom": {
+            "id": "classroom",
+            "title": "Classroom"
+        },
+        "lab": {
+            "id": "lab",
+            "title": "Lab"
+        },
+        "meeting": {
+            "id": "meeting",
+            "title": "Meeting Room"
+        },
+        "storage": {
+            "id": "storage",
+            "title": "Storage"
+        },
+        "machine": {
+            "id": "machine",
+            "title": "Machine Room"
+        },
+        "student": {
+            "id": "student",
+            "title": "Student Space"
+        }
+    },
+    "github": {
+        "upstream": "JMU-CS/cise-space-size",
+        "path": "public/assets/space.json"
+    },
+    "solid": {
+        "issuers": [
+            "https://login.inrupt.com",
+            "https://solidcommunity.net"
+        ],
+        "path": "cise-space-size/annotations.json"
+    }
+}

@@ -1,0 +1,20 @@
+rect, polygon {
+    fill: rgb(142, 228, 215);
+    stroke: rgb(69, 0, 132);
+    stroke-width: 1.5px;
+    /* keep outlines the same thickness on screen at any zoom */
+    vector-effect: non-scaling-stroke;
+}
+text {
+    font-family:"Helvetica";
+    font-size:8px; 
+}
+
+g.selected > rect, g.selected > polygon {
+    stroke:hotpink;
+    stroke-dasharray: 1,1,1,5,5,5,1,1,1;
+}
+
+g.editing {
+    cursor: crosshair;
+}

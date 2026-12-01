@@ -1,0 +1,15 @@
+# npx wrangler deploy --config server/wrangler.toml
+# then: npx wrangler secret put GITHUB_CLIENT_SECRET --config server/wrangler.toml
+#       npx wrangler secret put GITHUB_APP_PRIVATE_KEY --config server/wrangler.toml < path/to/app-key.pem
+name = "cise-space-size-api"
+main = "worker.ts"
+compatibility_date = "2026-11-01"
+
+# Serve the API from the app's own domain so requests are same-origin.
+routes = [{ pattern = "cise.mhciael.com/api/*", zone_name = "mhciael.com" }]
+
+[vars]
+GITHUB_CLIENT_ID = ""
+GITHUB_APP_ID = ""
+GITHUB_UPSTREAM = "JMU-CS/cise-space-size"
+# ALLOWED_USERS = "login1,login2"

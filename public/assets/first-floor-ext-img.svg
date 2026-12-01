@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" style="background: transparent; background-color: transparent;" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="1200px" height="801px" viewBox="-0.5 -0.5 1200 801">
+    <link
+    xmlns="http://www.w3.org/1999/xhtml"
+    rel="stylesheet"
+    href="../styles/floorplan.css"
+    type="text/css" />
+    <image x="-0.5" y="-0.5" width="1200" height="800" href="/assets/jpg-src/FirstFloor.jpg"/>
+    <g id="svg-spaces"></g>
+</svg>
