@@ -18,7 +18,7 @@ const sameBrush = (a: Brush | null, b: Brush) => a?.kind === b.kind && a.id === 
 function Controls({ params: { floors, currentFloor, currentRoom } }: IDockviewPanelProps<ControlsParams>) {
     const floor = currentFloor && floors ? floors[currentFloor] : undefined;
     const room = floor && currentRoom ? floor.spaces[currentRoom] : undefined;
-    const { stewards, stewardById, labels, labelById, brush, setBrush } = useEdit();
+    const { stewards, stewardById, labels, labelById, brush, setBrush, setHoverSteward } = useEdit();
     const { unsaved } = useStorageContext();
     const roomStewards = room?.stewards ?? [];
     const roomLabels = room?.labels ?? [];
@@ -26,7 +26,11 @@ function Controls({ params: { floors, currentFloor, currentRoom } }: IDockviewPa
     const chip = (b: Brush, title: string, swatch: React.ReactNode) => (
         <button key={`${b.kind}:${b.id}`} type="button" role="radio" aria-checked={sameBrush(brush, b)}
             className={`steward-chip${sameBrush(brush, b) ? ' active' : ''}`}
-            onClick={() => setBrush(b)}>
+            onClick={() => setBrush(b)}
+            {...(b.kind === 'steward' ? {
+                onMouseEnter: () => setHoverSteward(b.id), onMouseLeave: () => setHoverSteward(null),
+                onFocus: () => setHoverSteward(b.id), onBlur: () => setHoverSteward(null),
+            } : {})}>
             {swatch}{title}
         </button>
     );

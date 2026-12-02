@@ -13,17 +13,25 @@ type RoomProps = {
     polygon?: [number, number][];
     /** Fill colour from the room's steward; default fill when absent. */
     color?: string;
-    /** Highlight outline colour (rooms with the label being painted). */
-    outline?: string;
+    /** One outline per label on the room, drawn as nested bands; dimmed ones are drawn faintly. */
+    outlines?: { color: string; dim?: boolean }[];
+    /** Halve the fill's opacity (another steward's chip is hovered). */
+    faded?: boolean;
 };
 
 const LS_PREFIX = 'CISE_SPACES_'
 
-function Room({ floor, number, x, y, width, height, polygon, color, outline, setCurrentRoom, currentRoom }: RoomProps & { setCurrentRoom: React.Dispatch<React.SetStateAction<string>>, currentRoom: string }) {
+const OUTLINE_WIDTH = 3;
+
+function Room({ floor, number, x, y, width, height, polygon, color, outlines = [], faded, setCurrentRoom, currentRoom }: RoomProps & { setCurrentRoom: React.Dispatch<React.SetStateAction<string>>, currentRoom: string }) {
     const { brush, paintRoom } = useEdit();
-    const shapeStyle: React.CSSProperties | undefined = color || outline
-        ? { ...(color ? { fill: color } : {}), ...(outline ? { stroke: outline, strokeWidth: 4, strokeDasharray: 'none' } : {}) }
+    const shapeStyle: React.CSSProperties | undefined = color || faded
+        ? { ...(color ? { fill: color } : {}), ...(faded ? { fillOpacity: 0.5 } : {}) }
         : undefined;
+    const points = polygon && polygon.length >= 3 ? polygon.map(([px, py]) => `${px - x},${py - y}`).join(' ') : null;
+    const shape = (style?: React.CSSProperties, className?: string, key?: number) => points
+        ? <polygon key={key} className={className} points={points} style={style} />
+        : <rect key={key} className={className} width={width} height={height} style={style} />;
     function handleClick() {
         paintRoom(floor, number);
         if (setCurrentRoom) {
@@ -32,9 +40,11 @@ function Room({ floor, number, x, y, width, height, polygon, color, outline, set
         // ev.target.classN
     }
     return <g id={`${LS_PREFIX}${number}`} onClick={handleClick} data-floor={floor} transform={`translate(${x},${y})`} className={[currentRoom === number ? 'selected' : '', brush ? 'editing' : ''].join(' ').trim()}>
-        {polygon && polygon.length >= 3
-            ? <polygon points={polygon.map(([px, py]) => `${px - x},${py - y}`).join(' ')} style={shapeStyle} />
-            : <rect width={width} height={height} style={shapeStyle} />}
+        {shape(shapeStyle)}
+        {/* widest first, so each label shows as a band around the narrower ones drawn on top */}
+        {outlines.map((o, i) => shape({
+            stroke: o.color, strokeWidth: OUTLINE_WIDTH * (outlines.length - i), strokeOpacity: o.dim ? 0.25 : 1,
+        }, 'label-outline', i))}
         <text x={width / 2} y={height / 2 + 2} dominantBaseline="middle" textAnchor="middle" >
             {number}
         </text>
