@@ -41,6 +41,11 @@
             "id": "sis",
             "title": "SIS",
             "href": "https://www.jmu.edu/sis"
+        },
+        "csm": {
+            "id": "csm",
+            "title": "CSM",
+            "href": "https://www.jmu.edu/csm/"
         }
     },
     "labels": {
