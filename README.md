@@ -4,7 +4,7 @@ Floor plans of the building with every room outlined, for recording which unit s
 
 ## Editing stewards and labels
 
-Turn on **Edit stewards and labels** in the Controls panel, pick a steward (replaces the room's steward) or a label (toggles it on the room), and click rooms on the plan or in a floor's table. Stewards, labels and their colours come from `public/assets/config.json`.
+In the Controls panel, pick a steward (replaces the room's steward) or a label (toggles it on the room), and click rooms on the plan or in a floor's table. Stewards, labels and their colours come from `public/assets/config.json`.
 
 Unsaved changes are kept in the browser. The **Save & Sync** tab saves them:
 

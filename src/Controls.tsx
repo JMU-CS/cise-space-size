@@ -18,7 +18,7 @@ const sameBrush = (a: Brush | null, b: Brush) => a?.kind === b.kind && a.id === 
 function Controls({ params: { floors, currentFloor, currentRoom } }: IDockviewPanelProps<ControlsParams>) {
     const floor = currentFloor && floors ? floors[currentFloor] : undefined;
     const room = floor && currentRoom ? floor.spaces[currentRoom] : undefined;
-    const { stewards, stewardById, labels, labelById, editMode, setEditMode, brush, setBrush } = useEdit();
+    const { stewards, stewardById, labels, labelById, brush, setBrush } = useEdit();
     const { unsaved } = useStorageContext();
     const roomStewards = room?.stewards ?? [];
     const roomLabels = room?.labels ?? [];
@@ -53,12 +53,7 @@ function Controls({ params: { floors, currentFloor, currentRoom } }: IDockviewPa
             <dd>{room ? (roomLabels.length ? roomLabels.map(id => labelById[id]?.title ?? id).join(', ') : 'none') : '—'}</dd>
         </dl>
 
-        <div className="form-check form-switch mt-2">
-            <input className="form-check-input" type="checkbox" role="switch" id="edit-mode"
-                checked={editMode} onChange={e => setEditMode(e.target.checked)} />
-            <label className="form-check-label" htmlFor="edit-mode">Edit stewards and labels</label>
-        </div>
-        {editMode && <div className="steward-editor">
+        <div className="steward-editor mt-2">
             <div className="palette-heading">Steward <span>(replaces)</span></div>
             <div className="steward-palette" role="radiogroup" aria-label="Steward to assign">
                 {stewards.map(st => chip({ kind: 'steward', id: st.id }, st.title, <span className="swatch" style={{ background: st.color }} />))}
@@ -72,7 +67,7 @@ function Controls({ params: { floors, currentFloor, currentRoom } }: IDockviewPa
             </>}
             <p className="steward-hint">{hint}</p>
             {unsaved > 0 && <small className="text-muted">{unsaved} unsaved room{unsaved === 1 ? '' : 's'}; see the Save &amp; Sync tab.</small>}
-        </div>}
+        </div>
     </article>
 }
 

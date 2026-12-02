@@ -46,18 +46,13 @@ const components = {
 
 const floorPanelId = (floorId: string) => `floor_${floorId}`;
 
-const ResizeDockview = (props: { theme?: string, floors?: { [key: string]: Floor }, editMode: boolean,
+const ResizeDockview = (props: { theme?: string, floors?: { [key: string]: Floor },
   currentFloor: string, setCurrentFloor: React.Dispatch<React.SetStateAction<string>>, currentRoom: string, setCurrentRoom: React.Dispatch<React.SetStateAction<string>>}) => {
   const [api, setApi] = React.useState<DockviewReadyEvent['api'] | null>(null);
   const { floors, currentFloor, setCurrentFloor, currentRoom, setCurrentRoom } = props;
   // read by the tab-change listener, which is registered once and would otherwise see a stale floor
   const currentFloorRef = React.useRef(currentFloor);
   currentFloorRef.current = currentFloor;
-  // the controls group is taller while editing or while the Save & Sync tab is showing
-  const [storageShown, setStorageShown] = React.useState(false);
-  const tall = props.editMode || storageShown;
-  const tallRef = React.useRef(tall);
-  tallRef.current = tall;
 
   const onReady = (event: DockviewReadyEvent) => {
     setApi(event.api);
@@ -83,11 +78,6 @@ const ResizeDockview = (props: { theme?: string, floors?: { [key: string]: Floor
       title: 'Floor Plan',
       position: { direction: 'right', referencePanel: 'controls' },
       params: { floors, currentFloor, setCurrentRoom, currentRoom },
-    });
-
-    event.api.onDidActivePanelChange(panel => {
-      if (panel?.id === 'storage') setStorageShown(true);
-      else if (panel?.id === 'controls') setStorageShown(false);
     });
 
     // switching floor tabs switches the floor shown in the plan
@@ -122,7 +112,7 @@ const ResizeDockview = (props: { theme?: string, floors?: { [key: string]: Floor
       previous = floorPanelId(id);
       created = true;
     }
-    if (created) api.getPanel('controls')?.group.api.setSize({ height: tallRef.current ? 380 : 195 });
+    if (created) api.getPanel('controls')?.group.api.setSize({ height: 380 });
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [api, floors]);
 
@@ -143,10 +133,6 @@ const ResizeDockview = (props: { theme?: string, floors?: { [key: string]: Floor
     }
   }, [api, floors, currentFloor, setCurrentFloor, currentRoom, setCurrentRoom]);
 
-  React.useEffect(() => {
-    api?.getPanel('controls')?.group.api.setSize({ height: tall ? 380 : 195 });
-  }, [api, tall]);
-
   return (
     <DockviewReact
       theme={themeLight}
@@ -163,7 +149,6 @@ function App() {
   const [config, setConfig] = useState<Config | null>(null)
   const [currentFloor, setCurrentFloor] = useState<string>("1")
   const [currentRoom, setCurrentRoom] = useState<string>("")
-  const [editMode, setEditMode] = useState(false)
   const [brush, setBrush] = useState<Brush | null>(null)
   // stewards and labels from the last load or save (GitHub or Solid); null means as in space.json
   const [base, setBase] = useState<Annotations | null>(null)
@@ -198,7 +183,7 @@ function App() {
   const floors = current?.floors;
 
   const paintRoom = useCallback((floor: string, room: string) => {
-    if (!editMode || !brush) return;
+    if (!brush) return;
     const space = floors?.[floor]?.spaces[room];
     if (!space) return;
     const change = brush.kind === 'steward'
@@ -209,7 +194,7 @@ function App() {
           : [...(space.labels ?? []), brush.id],
       };
     setEdits(prev => ({ ...prev, [floor]: { ...prev[floor], [room]: { ...prev[floor]?.[room], ...change } } }));
-  }, [editMode, brush, floors]);
+  }, [brush, floors]);
 
   const storage = useStorage({
     data, config, current, unsaved,
@@ -218,13 +203,13 @@ function App() {
   });
 
   const editState = useMemo<EditState>(() => ({
-    stewards, stewardById, labels, labelById, editMode, setEditMode, brush, setBrush, paintRoom,
-  }), [stewards, stewardById, labels, labelById, editMode, brush, paintRoom]);
+    stewards, stewardById, labels, labelById, brush, setBrush, paintRoom,
+  }), [stewards, stewardById, labels, labelById, brush, paintRoom]);
 
   return (
     <StorageContext.Provider value={storage}>
       <EditContext.Provider value={editState}>
-        <ResizeDockview theme="dockview-theme-light" floors={floors} editMode={editMode} currentFloor={currentFloor} setCurrentFloor={setCurrentFloor} currentRoom={currentRoom} setCurrentRoom={setCurrentRoom} />
+        <ResizeDockview theme="dockview-theme-light" floors={floors} currentFloor={currentFloor} setCurrentFloor={setCurrentFloor} currentRoom={currentRoom} setCurrentRoom={setCurrentRoom} />
       </EditContext.Provider>
     </StorageContext.Provider>
   )

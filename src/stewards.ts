@@ -45,11 +45,9 @@ export type EditState = {
     stewardById: Record<string, Swatch>;
     labels: Swatch[];
     labelById: Record<string, Swatch>;
-    editMode: boolean;
-    setEditMode: (on: boolean) => void;
     brush: Brush | null;
     setBrush: (b: Brush | null) => void;
-    /** In edit mode with a brush chosen, applies it to the room. Does nothing otherwise. */
+    /** With a brush chosen, applies it to the room. Does nothing otherwise. */
     paintRoom: (floor: string, number: string) => void;
 };
 

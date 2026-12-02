@@ -20,7 +20,7 @@ type RoomProps = {
 const LS_PREFIX = 'CISE_SPACES_'
 
 function Room({ floor, number, x, y, width, height, polygon, color, outline, setCurrentRoom, currentRoom }: RoomProps & { setCurrentRoom: React.Dispatch<React.SetStateAction<string>>, currentRoom: string }) {
-    const { editMode, paintRoom } = useEdit();
+    const { brush, paintRoom } = useEdit();
     const shapeStyle: React.CSSProperties | undefined = color || outline
         ? { ...(color ? { fill: color } : {}), ...(outline ? { stroke: outline, strokeWidth: 4, strokeDasharray: 'none' } : {}) }
         : undefined;
@@ -31,7 +31,7 @@ function Room({ floor, number, x, y, width, height, polygon, color, outline, set
         }
         // ev.target.classN
     }
-    return <g id={`${LS_PREFIX}${number}`} onClick={handleClick} data-floor={floor} transform={`translate(${x},${y})`} className={[currentRoom === number ? 'selected' : '', editMode ? 'editing' : ''].join(' ').trim()}>
+    return <g id={`${LS_PREFIX}${number}`} onClick={handleClick} data-floor={floor} transform={`translate(${x},${y})`} className={[currentRoom === number ? 'selected' : '', brush ? 'editing' : ''].join(' ').trim()}>
         {polygon && polygon.length >= 3
             ? <polygon points={polygon.map(([px, py]) => `${px - x},${py - y}`).join(' ')} style={shapeStyle} />
             : <rect width={width} height={height} style={shapeStyle} />}

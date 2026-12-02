@@ -11,9 +11,9 @@ function FloorPlan({params: { floors,
     currentFloor,
     setCurrentRoom,
     currentRoom }}: IDockviewPanelProps<{ floors: any, currentFloor?: string, setCurrentRoom: React.Dispatch<React.SetStateAction<string>>, currentRoom: string }>) {
-    const { stewardById, labelById, editMode, brush } = useEdit();
+    const { stewardById, labelById, brush } = useEdit();
     // while painting a label, outline the rooms that already have it
-    const outlineLabel = editMode && brush?.kind === 'label' ? brush.id : null;
+    const outlineLabel = brush?.kind === 'label' ? brush.id : null;
 
     return (
         <FloorPlanSVG href={currentFloor ? floors?.[currentFloor]?.href : undefined}>
