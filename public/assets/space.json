@@ -6509,7 +6509,9 @@
                     "stewards": [
                         "cs"
                     ],
-                    "labels": [],
+                    "labels": [
+                        "office"
+                    ],
                     "notes": []
                 },
                 "107": {
@@ -6557,7 +6559,9 @@
                     "stewards": [
                         "cs"
                     ],
-                    "labels": [],
+                    "labels": [
+                        "office"
+                    ],
                     "notes": []
                 },
                 "108": {
@@ -6621,7 +6625,9 @@
                     "stewards": [
                         "cise"
                     ],
-                    "labels": [],
+                    "labels": [
+                        "office"
+                    ],
                     "notes": []
                 },
                 "109": {
@@ -6669,7 +6675,9 @@
                     "stewards": [
                         "cs"
                     ],
-                    "labels": [],
+                    "labels": [
+                        "office"
+                    ],
                     "notes": []
                 },
                 "112": {
@@ -6729,7 +6737,9 @@
                     "stewards": [
                         "cs"
                     ],
-                    "labels": [],
+                    "labels": [
+                        "office"
+                    ],
                     "notes": []
                 },
                 "113": {
@@ -6777,7 +6787,9 @@
                     "stewards": [
                         "cs"
                     ],
-                    "labels": [],
+                    "labels": [
+                        "office"
+                    ],
                     "notes": []
                 },
                 "116": {
@@ -6841,7 +6853,9 @@
                     "stewards": [
                         "cs"
                     ],
-                    "labels": [],
+                    "labels": [
+                        "office"
+                    ],
                     "notes": []
                 },
                 "117": {
@@ -6889,7 +6903,9 @@
                     "stewards": [
                         "cs"
                     ],
-                    "labels": [],
+                    "labels": [
+                        "office"
+                    ],
                     "notes": []
                 },
                 "118": {
@@ -7045,7 +7061,9 @@
                     "stewards": [
                         "cs"
                     ],
-                    "labels": [],
+                    "labels": [
+                        "office"
+                    ],
                     "notes": []
                 },
                 "121": {
@@ -7109,7 +7127,9 @@
                     "stewards": [
                         "cs"
                     ],
-                    "labels": [],
+                    "labels": [
+                        "office"
+                    ],
                     "notes": []
                 },
                 "122": {
@@ -7165,7 +7185,9 @@
                     "stewards": [
                         "cs"
                     ],
-                    "labels": [],
+                    "labels": [
+                        "office"
+                    ],
                     "notes": []
                 },
                 "123": {
@@ -7229,7 +7251,9 @@
                     "stewards": [
                         "cise"
                     ],
-                    "labels": [],
+                    "labels": [
+                        "office"
+                    ],
                     "notes": []
                 },
                 "124": {
@@ -7337,7 +7361,9 @@
                     "stewards": [
                         "cise"
                     ],
-                    "labels": [],
+                    "labels": [
+                        "office"
+                    ],
                     "notes": []
                 },
                 "126": {
@@ -7381,7 +7407,9 @@
                     "stewards": [
                         "cise"
                     ],
-                    "labels": [],
+                    "labels": [
+                        "office"
+                    ],
                     "notes": []
                 },
                 "127": {
@@ -7441,7 +7469,9 @@
                     "stewards": [
                         "cs"
                     ],
-                    "labels": [],
+                    "labels": [
+                        "office"
+                    ],
                     "notes": []
                 },
                 "129": {
@@ -7969,7 +7999,9 @@
                     "stewards": [
                         "cise"
                     ],
-                    "labels": [],
+                    "labels": [
+                        "classroom"
+                    ],
                     "notes": []
                 },
                 "138": {
