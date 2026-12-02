@@ -47,6 +47,9 @@ export type EditState = {
     labelById: Record<string, Swatch>;
     brush: Brush | null;
     setBrush: (b: Brush | null) => void;
+    /** Steward whose chip is hovered ('' for None): other rooms' fills are faded. */
+    hoverSteward: string | null;
+    setHoverSteward: (id: string | null) => void;
     /** With a brush chosen, applies it to the room. Does nothing otherwise. */
     paintRoom: (floor: string, number: string) => void;
 };
@@ -63,4 +66,10 @@ export function useEdit(): EditState {
 export function roomColor(stewards: string[] | undefined, stewardById: Record<string, Swatch>): string | undefined {
     const first = stewards?.[0];
     return first ? stewardById[first]?.color : undefined;
+}
+
+/** Whether a room is faded while a steward chip is hovered: it isn't that steward's ('' = rooms with none). */
+export function fadedFor(stewards: string[] | undefined, hover: string | null): boolean {
+    if (hover === null) return false;
+    return hover === '' ? (stewards?.length ?? 0) > 0 : !(stewards ?? []).includes(hover);
 }

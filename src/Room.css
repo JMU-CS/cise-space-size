@@ -18,3 +18,12 @@ g.selected > rect, g.selected > polygon {
 g.editing {
     cursor: crosshair;
 }
+
+rect.label-outline, polygon.label-outline {
+    fill: none;
+    stroke-dasharray: none;
+    pointer-events: none;
+}
+g.selected > .label-outline {
+    stroke-dasharray: 1,1,1,5,5,5,1,1,1;
+}

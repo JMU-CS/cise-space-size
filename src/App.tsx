@@ -150,6 +150,7 @@ function App() {
   const [currentFloor, setCurrentFloor] = useState<string>("1")
   const [currentRoom, setCurrentRoom] = useState<string>("")
   const [brush, setBrush] = useState<Brush | null>(null)
+  const [hoverSteward, setHoverSteward] = useState<string | null>(null)
   // stewards and labels from the last load or save (GitHub or Solid); null means as in space.json
   const [base, setBase] = useState<Annotations | null>(null)
   const [edits, setEdits] = useState<Edits>(loadEdits)
@@ -203,8 +204,8 @@ function App() {
   });
 
   const editState = useMemo<EditState>(() => ({
-    stewards, stewardById, labels, labelById, brush, setBrush, paintRoom,
-  }), [stewards, stewardById, labels, labelById, brush, paintRoom]);
+    stewards, stewardById, labels, labelById, brush, setBrush, hoverSteward, setHoverSteward, paintRoom,
+  }), [stewards, stewardById, labels, labelById, brush, hoverSteward, paintRoom]);
 
   return (
     <StorageContext.Provider value={storage}>
