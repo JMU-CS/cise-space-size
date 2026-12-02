@@ -8185,7 +8185,9 @@
                     "stewards": [
                         "cs"
                     ],
-                    "labels": [],
+                    "labels": [
+                        "classroom"
+                    ],
                     "notes": []
                 },
                 "142": {
@@ -8341,7 +8343,9 @@
                     "stewards": [
                         "cs"
                     ],
-                    "labels": [],
+                    "labels": [
+                        "classroom"
+                    ],
                     "notes": []
                 },
                 "146": {
@@ -8621,7 +8625,9 @@
                     "stewards": [
                         "cs"
                     ],
-                    "labels": [],
+                    "labels": [
+                        "classroom"
+                    ],
                     "notes": []
                 },
                 "149": {
@@ -8801,7 +8807,9 @@
                     "stewards": [
                         "cs"
                     ],
-                    "labels": [],
+                    "labels": [
+                        "classroom"
+                    ],
                     "notes": []
                 },
                 "151": {
@@ -9505,7 +9513,7 @@
                     ],
                     "area": 3027.4,
                     "stewards": [
-                        "cise"
+                        "engr"
                     ],
                     "labels": [],
                     "notes": []
@@ -9785,9 +9793,11 @@
                     ],
                     "area": 6400,
                     "stewards": [
-                        "cise"
+                        "engr"
                     ],
-                    "labels": [],
+                    "labels": [
+                        "classroom"
+                    ],
                     "notes": []
                 },
                 "1007": {
@@ -10085,9 +10095,11 @@
                     ],
                     "area": 6540.9,
                     "stewards": [
-                        "cise"
+                        "engr"
                     ],
-                    "labels": [],
+                    "labels": [
+                        "classroom"
+                    ],
                     "notes": []
                 },
                 "1015": {
@@ -11223,9 +11235,11 @@
                     ],
                     "area": 7354.1,
                     "stewards": [
-                        "cise"
+                        "engr"
                     ],
-                    "labels": [],
+                    "labels": [
+                        "student"
+                    ],
                     "notes": []
                 },
                 "1102": {
@@ -11267,9 +11281,11 @@
                     ],
                     "area": 454.1,
                     "stewards": [
-                        "cise"
+                        "engr"
                     ],
-                    "labels": [],
+                    "labels": [
+                        "office"
+                    ],
                     "notes": []
                 },
                 "1103": {
@@ -11311,9 +11327,11 @@
                     ],
                     "area": 472.9,
                     "stewards": [
-                        "cise"
+                        "engr"
                     ],
-                    "labels": [],
+                    "labels": [
+                        "office"
+                    ],
                     "notes": []
                 },
                 "1104": {
@@ -11387,9 +11405,11 @@
                     ],
                     "area": 739,
                     "stewards": [
-                        "cise"
+                        "engr"
                     ],
-                    "labels": [],
+                    "labels": [
+                        "office"
+                    ],
                     "notes": []
                 },
                 "1105": {
@@ -11435,9 +11455,11 @@
                     ],
                     "area": 524,
                     "stewards": [
-                        "cise"
+                        "engr"
                     ],
-                    "labels": [],
+                    "labels": [
+                        "office"
+                    ],
                     "notes": []
                 },
                 "1106": {
@@ -11495,9 +11517,11 @@
                     ],
                     "area": 497.6,
                     "stewards": [
-                        "cise"
+                        "engr"
                     ],
-                    "labels": [],
+                    "labels": [
+                        "office"
+                    ],
                     "notes": []
                 },
                 "1107": {
@@ -11543,9 +11567,11 @@
                     ],
                     "area": 509.3,
                     "stewards": [
-                        "cise"
+                        "engr"
                     ],
-                    "labels": [],
+                    "labels": [
+                        "office"
+                    ],
                     "notes": []
                 },
                 "1108": {
@@ -11599,9 +11625,11 @@
                     ],
                     "area": 742.9,
                     "stewards": [
-                        "cise"
+                        "engr"
                     ],
-                    "labels": [],
+                    "labels": [
+                        "office"
+                    ],
                     "notes": []
                 },
                 "1109": {
@@ -11651,9 +11679,11 @@
                     ],
                     "area": 476,
                     "stewards": [
-                        "cise"
+                        "engr"
                     ],
-                    "labels": [],
+                    "labels": [
+                        "office"
+                    ],
                     "notes": []
                 },
                 "1110": {
@@ -11705,7 +11735,9 @@
                     "stewards": [
                         "engr"
                     ],
-                    "labels": [],
+                    "labels": [
+                        "office"
+                    ],
                     "notes": []
                 },
                 "1111": {
@@ -11747,9 +11779,11 @@
                     ],
                     "area": 496.6,
                     "stewards": [
-                        "cise"
+                        "engr"
                     ],
-                    "labels": [],
+                    "labels": [
+                        "office"
+                    ],
                     "notes": []
                 },
                 "1112": {
@@ -11799,9 +11833,11 @@
                     ],
                     "area": 487.1,
                     "stewards": [
-                        "cise"
+                        "engr"
                     ],
-                    "labels": [],
+                    "labels": [
+                        "office"
+                    ],
                     "notes": []
                 },
                 "1113": {
@@ -11863,9 +11899,11 @@
                     ],
                     "area": 479.6,
                     "stewards": [
-                        "cise"
+                        "engr"
                     ],
-                    "labels": [],
+                    "labels": [
+                        "office"
+                    ],
                     "notes": []
                 },
                 "1114": {
@@ -11907,9 +11945,11 @@
                     ],
                     "area": 502.4,
                     "stewards": [
-                        "cise"
+                        "engr"
                     ],
-                    "labels": [],
+                    "labels": [
+                        "office"
+                    ],
                     "notes": []
                 },
                 "1115": {
@@ -11971,9 +12011,11 @@
                     ],
                     "area": 487.9,
                     "stewards": [
-                        "cise"
+                        "engr"
                     ],
-                    "labels": [],
+                    "labels": [
+                        "office"
+                    ],
                     "notes": []
                 },
                 "1116": {
@@ -18080,7 +18122,9 @@
                     "stewards": [
                         "cs"
                     ],
-                    "labels": [],
+                    "labels": [
+                        "classroom"
+                    ],
                     "notes": []
                 },
                 "240": {
@@ -18414,7 +18458,9 @@
                     "stewards": [
                         "cs"
                     ],
-                    "labels": [],
+                    "labels": [
+                        "classroom"
+                    ],
                     "notes": []
                 },
                 "246": {
@@ -18686,7 +18732,9 @@
                     "stewards": [
                         "cs"
                     ],
-                    "labels": [],
+                    "labels": [
+                        "classroom"
+                    ],
                     "notes": []
                 },
                 "250": {
@@ -18750,7 +18798,9 @@
                     "stewards": [
                         "cs"
                     ],
-                    "labels": [],
+                    "labels": [
+                        "classroom"
+                    ],
                     "notes": []
                 },
                 "251": {
@@ -19388,7 +19438,9 @@
                     "stewards": [
                         "cs"
                     ],
-                    "labels": [],
+                    "labels": [
+                        "classroom"
+                    ],
                     "notes": []
                 },
                 "261": {
