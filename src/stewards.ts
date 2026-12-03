@@ -15,6 +15,9 @@ export const PALETTE = [
     '#66a61e', // green
     '#a6761d', // brown
     '#636363', // gray
+    '#b2182b', // crimson
+    '#bcbd22', // olive
+    '#393b79', // indigo
 ];
 
 // Labels are shown as outlines, so they get darker, high-contrast colours.

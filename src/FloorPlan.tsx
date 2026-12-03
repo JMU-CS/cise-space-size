@@ -19,7 +19,7 @@ function FloorPlan({params: { floors,
         .map(id => ({ color: labelById[id].color, dim: paintingLabel !== null && id !== paintingLabel }));
 
     return (
-        <FloorPlanSVG href={currentFloor ? floors?.[currentFloor]?.href : undefined}>
+        <FloorPlanSVG href={currentFloor ? floors?.[currentFloor]?.href : undefined} image={currentFloor ? floors?.[currentFloor]?.image : undefined}>
             {/* draw larger rooms first so rooms nested inside them stay visible and clickable */}
             {floors && currentFloor && floors?.[currentFloor] && Object.keys(floors[currentFloor].spaces)
                 .sort((a, b) => {

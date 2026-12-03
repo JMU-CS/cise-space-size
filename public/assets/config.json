@@ -3,22 +3,22 @@
         "0": {
             "id": "0",
             "title": "Ground Floor",
-            "href": "assets/jpg-src/GroundLevel.jpg"
+            "href": "assets/King_EnGeo_Floor0.png"
         },
         "1": {
             "id": "1",
             "title": "First Floor",
-            "href": "assets/jpg-src/FirstFloor.jpg"
+            "href": "assets/King_EnGeo_Floor1.png"
         },
         "2": {
             "id": "2",
             "title": "Second Floor",
-            "href": "assets/jpg-src/SecondFloor.jpg"
+            "href": "assets/King_EnGeo_Floor2.png"
         },
         "3": {
             "id": "3",
             "title": "Third Floor",
-            "href": "assets/jpg-src/ThirdFloor.jpg"
+            "href": "assets/King_EnGeo_Floor3.png"
         }
     },
     "stewards": {
@@ -46,6 +46,30 @@
             "id": "csm",
             "title": "CSM",
             "href": "https://www.jmu.edu/csm/"
+        },
+        "isnw": {
+            "id": "isnw",
+            "title": "ISNW"
+        },
+        "geol": {
+            "id": "geol",
+            "title": "Geology"
+        },
+        "chem": {
+            "id": "chem",
+            "title": "Chemistry"
+        },
+        "phys": {
+            "id": "phys",
+            "title": "Physics"
+        },
+        "bio": {
+            "id": "bio",
+            "title": "Biology"
+        },
+        "coe": {
+            "id": "coe",
+            "title": "COE"
         }
     },
     "labels": {

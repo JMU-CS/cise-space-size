@@ -26,7 +26,8 @@ function Controls({ params: { floors, currentFloor, currentRoom } }: IDockviewPa
     const chip = (b: Brush, title: string, swatch: React.ReactNode) => (
         <button key={`${b.kind}:${b.id}`} type="button" role="radio" aria-checked={sameBrush(brush, b)}
             className={`steward-chip${sameBrush(brush, b) ? ' active' : ''}`}
-            onClick={() => setBrush(b)}
+            // clicking the chosen chip again puts the brush down
+            onClick={() => setBrush(sameBrush(brush, b) ? null : b)}
             {...(b.kind === 'steward' ? {
                 onMouseEnter: () => setHoverSteward(b.id), onMouseLeave: () => setHoverSteward(null),
                 onFocus: () => setHoverSteward(b.id), onBlur: () => setHoverSteward(null),

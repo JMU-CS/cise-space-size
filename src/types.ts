@@ -12,10 +12,15 @@ export type Room = {
   notes?: string[];
 };
 
+/** Where a floor's image sits in plan units (the plan is 1200 x 800). */
+export type ImageBox = { x: number; y: number; width: number; height: number };
+
 export type Floor = {
   id: string;
   title: string;
   href: string;
+  /** Placement of the image under the room outlines; defaults to the whole plan. */
+  image?: ImageBox;
   spaces: { [number: string]: Room };
 };
 
