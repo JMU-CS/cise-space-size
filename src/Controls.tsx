@@ -18,7 +18,7 @@ const sameBrush = (a: Brush | null, b: Brush) => a?.kind === b.kind && a.id === 
 function Controls({ params: { floors, currentFloor, currentRoom } }: IDockviewPanelProps<ControlsParams>) {
     const floor = currentFloor && floors ? floors[currentFloor] : undefined;
     const room = floor && currentRoom ? floor.spaces[currentRoom] : undefined;
-    const { stewards, stewardById, labels, labelById, brush, setBrush, setHoverSteward } = useEdit();
+    const { stewards, stewardById, labels, labelById, brush, setBrush, setHoverSteward, editMode } = useEdit();
     const { unsaved } = useStorageContext();
     const roomStewards = room?.stewards ?? [];
     const roomLabels = room?.labels ?? [];
@@ -37,7 +37,8 @@ function Controls({ params: { floors, currentFloor, currentRoom } }: IDockviewPa
     );
 
     const hint =
-        brush === null ? 'Choose a steward or label, then click rooms on the plan or in the table.'
+        editMode ? 'Editing rooms: drag a room to move it, or its handles to resize it, or edit its row in the table. Choosing a steward or label here ends editing.'
+            : brush === null ? 'Choose a steward or label, then click rooms on the plan or in the table.'
             : brush.kind === 'steward' && brush.id === '' ? 'Click rooms to remove their stewards.'
                 : brush.kind === 'steward' ? `Click rooms to assign them to ${stewardById[brush.id]?.title ?? brush.id}.`
                     : `Click rooms to add or remove the label "${labelById[brush.id]?.title ?? brush.id}". Rooms that have it are outlined.`;

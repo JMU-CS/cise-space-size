@@ -2,14 +2,27 @@
 
 Floor plans of the building with every room outlined, for recording which unit stewards each room and what it's used for.
 
-## Editing stewards and labels
+## Editing
+
+### Stewards and labels
 
 In the Controls panel, pick a steward (replaces the room's steward) or a label (toggles it on the room), and click rooms on the plan or in a floor's table. Stewards, labels and their colours come from `public/assets/config.json`.
+
+### Rooms
+
+**Edit rooms**, over the plan and above each floor's table, turns on edit mode:
+
+- **On the plan**: drag a room to move it; select it and drag a handle to resize it. Resizing stretches the room's outline; it can't change individual corners.
+- **In the table**: edit a room's number, position, size, stewards, labels and notes. Enter or leaving the cell keeps the change, Escape drops it. Notes go one per line (Shift+Enter).
+- **Delete**: the button in the room's row, **Delete** in the toolbar, or the Delete key with the room selected.
+- **Undo** (or Ctrl/Cmd+Z) takes back unsaved changes one at a time.
+
+### Saving
 
 Unsaved changes are kept in the browser. The **Save & Sync** tab saves them:
 
 - **GitHub**: saves are committed to a branch for that user, `edits/<login>`, on the upstream repository (`github.upstream` in `config.json`), credited to them with a `Co-authored-by` line. Users can also attach files to propose, such as a newer floor plan image or a `space.json` with updated room shapes. After saving, the app offers to share the changes, which opens a pull request for the maintainers to review. Later saves are added to that pull request. Once it's merged, the next save starts the branch afresh from the default branch.
-- **Solid pod**: signs in with the user's identity provider (OIDC with PKCE) and stores every room's stewards and labels in `cise-space-size/annotations.json` in their pod (`solid.path` in `config.json`).
+- **Solid pod**: signs in with the user's identity provider (OIDC with PKCE) and stores every room's stewards and labels, and any other room changes, in `cise-space-size/annotations.json` in their pod (`solid.path` in `config.json`).
 - **Download space.json**: the current data, to commit by hand.
 
 When you sign in, the app loads what you last saved there.

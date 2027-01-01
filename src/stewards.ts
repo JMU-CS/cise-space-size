@@ -1,5 +1,5 @@
 import { createContext, useContext } from 'react';
-import type { Named } from './types';
+import type { Named, Room } from './types';
 
 /** A steward or label with its display colour. */
 export type Swatch = Named & { color: string };
@@ -37,7 +37,7 @@ export function withColors(items: { [id: string]: Named } | undefined, palette: 
 }
 
 /**
- * What clicking a room does in edit mode:
+ * What clicking a room does while a steward or label is chosen:
  * - steward: replaces the room's stewards with this one ('' clears them)
  * - label: toggles this label on the room
  */
@@ -55,6 +55,16 @@ export type EditState = {
     setHoverSteward: (id: string | null) => void;
     /** With a brush chosen, applies it to the room. Does nothing otherwise. */
     paintRoom: (floor: string, number: string) => void;
+    /** Whether rooms can be moved, resized, deleted and edited in the table. Never on while there's a brush. */
+    editMode: boolean;
+    setEditMode: (on: boolean) => void;
+    patchRoom: (floor: string, number: string, fields: Partial<Room>) => void;
+    /** Returns what's wrong with the new number, or null once renamed. */
+    renameRoom: (floor: string, from: string, to: string) => string | null;
+    deleteRoom: (floor: string, number: string) => void;
+    /** Takes back the last unsaved change, including painted stewards and labels. */
+    undo: () => void;
+    canUndo: boolean;
 };
 
 export const EditContext = createContext<EditState | null>(null);

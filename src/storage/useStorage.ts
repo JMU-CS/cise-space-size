@@ -1,5 +1,5 @@
 import { createContext, useCallback, useContext, useEffect, useRef, useState } from 'react';
-import { applyAnnotations, extractAnnotations, toAnnotationsFile, type Annotations } from '../annotations';
+import { applyChanges, extractAnnotations, fromAnnotationsFile, toAnnotationsFile, type Changes } from '../annotations';
 import type { Config, SpaceData } from '../types';
 import {
   githubClientId, githubHandleRedirect, githubLoad, githubLogin, githubLogout, githubSave, githubShare, githubStatus, githubToken,
@@ -12,6 +12,9 @@ export type Source =
   | { kind: 'github'; ref: string }
   | { kind: 'solid'; url: string };
 
+/** What was last loaded or saved: a whole space.json (GitHub), or changes to the app's own (Solid). */
+export type Base = { data?: SpaceData; changes?: Changes };
+
 export type Message = { kind: 'info' | 'success' | 'error'; text: string; href?: string; linkText?: string };
 
 /** A file the user wants to propose alongside their edits, e.g. a new floor plan image or room shapes. */
@@ -22,7 +25,7 @@ export type StorageState = {
   busy: string | null;
   message: Message | null;
   clearMessage: () => void;
-  /** Where the stewards and labels currently shown were loaded from. */
+  /** Where the rooms currently shown were loaded from. */
   source: Source;
   unsaved: number;
   downloadSpaceJson: () => void;
@@ -109,13 +112,15 @@ function readBase64(file: File): Promise<string> {
   });
 }
 
-export function useStorage({ data, config, current, unsaved, setBase, clearEdits }: {
+export function useStorage({ data, config, current, pending, unsaved, setBase, clearEdits }: {
   data: SpaceData | null;
   config: Config | null;
-  /** space.json with the loaded annotations and unsaved edits applied. */
+  /** space.json with the loaded changes and unsaved edits applied. */
   current: SpaceData | null;
+  /** The loaded changes (if from Solid) and unsaved edits, i.e. what GitHub may not have. */
+  pending: Changes;
   unsaved: number;
-  setBase: (ann: Annotations | null) => void;
+  setBase: (base: Base | null) => void;
   clearEdits: () => void;
 }): StorageState {
   const [ready, setReady] = useState(false);
@@ -184,13 +189,13 @@ export function useStorage({ data, config, current, unsaved, setBase, clearEdits
       setMessage({ kind: 'error', text: `${spaceJsonPath} wasn't found on ${res.ref}.` });
       return;
     }
-    setBase(extractAnnotations(JSON.parse(res.content) as SpaceData));
+    setBase({ data: JSON.parse(res.content) as SpaceData });
     setSource({ kind: 'github', ref: res.ref });
     setMessage({
       kind: 'info',
       text: res.fromBranch
         ? `Loaded your saved changes from ${res.ref}.`
-        : `Loaded the latest stewards and labels from ${res.ref}.`,
+        : `Loaded the latest rooms from ${res.ref}.`,
     });
   }), [run, setBase, spaceJsonPath]);
 
@@ -202,9 +207,9 @@ export function useStorage({ data, config, current, unsaved, setBase, clearEdits
       setMessage({ kind: 'info', text: 'Nothing saved in your pod yet. Save to create it.' });
       return;
     }
-    setBase(file.floors);
+    setBase({ changes: fromAnnotationsFile(file) });
     setSource({ kind: 'solid', url: solidSettings.path });
-    setMessage({ kind: 'info', text: `Loaded stewards and labels saved to your pod on ${new Date(file.updated).toLocaleString()}.` });
+    setMessage({ kind: 'info', text: `Loaded the changes saved to your pod on ${new Date(file.updated).toLocaleString()}.` });
   }), [run, setBase, solidSettings]);
 
   // once signed in, show what was last saved (whichever store was used last)
@@ -220,8 +225,8 @@ export function useStorage({ data, config, current, unsaved, setBase, clearEdits
     if (useGithub) loadGithub(); else loadSolid();
   }, [ready, data, config, token, githubUnavailable, status, webId, solidUnavailable, loadGithub, loadSolid]);
 
-  const saved = (ann: Annotations, src: Source) => {
-    setBase(ann);
+  const saved = (base: Base, src: Source) => {
+    setBase(base);
     clearEdits();
     setSource(src);
     localStorage.setItem(LAST_SOURCE_KEY, src.kind);
@@ -229,7 +234,6 @@ export function useStorage({ data, config, current, unsaved, setBase, clearEdits
 
   const githubSaveNow = () => run('Saving to GitHub…', async () => {
     if (!current) return;
-    const ann = extractAnnotations(current);
     // a proposed replacement space.json (e.g. new room shapes) gets the edits applied on top of it
     const replacement = attachments.find(a => a.path === spaceJsonPath);
     let baseText: string | null;
@@ -245,7 +249,10 @@ export function useStorage({ data, config, current, unsaved, setBase, clearEdits
     } catch {
       throw new Error(`${replacement ? replacement.file.name : spaceJsonPath} isn't valid JSON`);
     }
-    const { data: next, changed } = applyAnnotations(base, ann);
+    const edited = applyChanges(base, pending);
+    // the replacement may predate the stewards and labels shown, so it gets all of them
+    const annotated = applyChanges(edited.data, replacement ? extractAnnotations(current) : null);
+    const next = annotated.data, changed = edited.changed + annotated.changed;
 
     const files: SaveFile[] = [];
     if (changed > 0 || replacement) files.push({ path: spaceJsonPath, content: JSON.stringify(next, null, 4) + '\n' });
@@ -254,18 +261,18 @@ export function useStorage({ data, config, current, unsaved, setBase, clearEdits
       files.push({ path: a.path, content: await readBase64(a.file), encoding: 'base64' });
     }
     if (files.length === 0) {
-      saved(ann, { kind: 'github', ref: status?.branch ?? 'GitHub' });
-      setMessage({ kind: 'info', text: 'GitHub already has these stewards and labels; nothing to save.' });
+      saved({ data: next }, { kind: 'github', ref: status?.branch ?? 'GitHub' });
+      setMessage({ kind: 'info', text: 'GitHub already has these changes; nothing to save.' });
       return;
     }
     const parts = [
-      changed > 0 ? `update stewards and labels for ${plural(changed, 'room')}` : '',
+      changed > 0 ? `update ${plural(changed, 'room')}` : '',
       replacement ? 'propose a new space.json' : '',
       attachments.filter(a => a.path !== spaceJsonPath).length ? `add ${attachments.filter(a => a.path !== spaceJsonPath).map(a => a.path).join(', ')}` : '',
     ].filter(Boolean);
     const summary = parts.join('; ');
     const result = await githubSave(files, summary.charAt(0).toUpperCase() + summary.slice(1));
-    saved(ann, { kind: 'github', ref: result.branch });
+    saved({ data: next }, { kind: 'github', ref: result.branch });
     setAttachments([]);
     setStatus(s => (s ? { ...s, branchUrl: result.branchUrl, ahead: result.ahead, pr: result.pr } : s));
     setAskShare(result.ahead > 0 && !result.pr);
@@ -300,10 +307,10 @@ export function useStorage({ data, config, current, unsaved, setBase, clearEdits
   });
 
   const solidSaveNow = () => run('Saving to your pod…', async () => {
-    if (!current || !solidSettings) return;
-    const ann = extractAnnotations(current);
-    const url = await solidSave(solidSettings.path, toAnnotationsFile(ann));
-    saved(ann, { kind: 'solid', url });
+    if (!data || !current || !solidSettings) return;
+    const file = toAnnotationsFile(data, current);
+    const url = await solidSave(solidSettings.path, file);
+    saved({ changes: fromAnnotationsFile(file) }, { kind: 'solid', url });
     setMessage({ kind: 'success', text: 'Saved to your pod.', href: url, linkText: 'Open file' });
   });
 
