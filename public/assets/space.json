@@ -6010,9 +6010,7 @@
                         ]
                     ],
                     "area": 4159,
-                    "stewards": [
-                        "cs"
-                    ],
+                    "stewards": [],
                     "labels": [
                         "classroom"
                     ],
@@ -6192,9 +6190,7 @@
                         ]
                     ],
                     "area": 4001.2,
-                    "stewards": [
-                        "cs"
-                    ],
+                    "stewards": [],
                     "labels": [
                         "classroom"
                     ],
@@ -6762,7 +6758,9 @@
                         ]
                     ],
                     "area": 14654.7,
-                    "stewards": [],
+                    "stewards": [
+                        "cise"
+                    ],
                     "labels": [],
                     "notes": []
                 },
