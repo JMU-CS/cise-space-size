@@ -27,3 +27,26 @@ rect.label-outline, polygon.label-outline {
 g.selected > .label-outline {
     stroke-dasharray: 1,1,1,5,5,5,1,1,1;
 }
+
+g.movable {
+    cursor: move;
+}
+
+/* the selected room's box and handles in edit mode */
+.resize-box {
+    fill: none;
+    stroke: #0d6efd;
+    stroke-width: 1px;
+    pointer-events: none;
+}
+.resize-handle, .resize-handle-inner {
+    fill: none;
+    stroke: #0d6efd;
+    stroke-width: 11px;
+    stroke-linecap: square;
+    vector-effect: non-scaling-stroke;
+}
+.resize-handle-inner {
+    stroke: white;
+    stroke-width: 7px;
+}

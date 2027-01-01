@@ -17,13 +17,15 @@ type RoomProps = {
     outlines?: { color: string; dim?: boolean }[];
     /** Halve the fill's opacity (another steward's chip is hovered). */
     faded?: boolean;
+    /** In edit mode, lets the room be dragged. */
+    dragHandlers?: React.DOMAttributes<SVGGElement>;
 };
 
 const LS_PREFIX = 'CISE_SPACES_'
 
 const OUTLINE_WIDTH = 3;
 
-function Room({ floor, number, x, y, width, height, polygon, color, outlines = [], faded, setCurrentRoom, currentRoom }: RoomProps & { setCurrentRoom: React.Dispatch<React.SetStateAction<string>>, currentRoom: string }) {
+function Room({ floor, number, x, y, width, height, polygon, color, outlines = [], faded, dragHandlers, setCurrentRoom, currentRoom }: RoomProps & { setCurrentRoom: React.Dispatch<React.SetStateAction<string>>, currentRoom: string }) {
     const { brush, paintRoom } = useEdit();
     const shapeStyle: React.CSSProperties | undefined = color || faded
         ? { ...(color ? { fill: color } : {}), ...(faded ? { fillOpacity: 0.5 } : {}) }
@@ -39,7 +41,7 @@ function Room({ floor, number, x, y, width, height, polygon, color, outlines = [
         }
         // ev.target.classN
     }
-    return <g id={`${LS_PREFIX}${number}`} onClick={handleClick} data-floor={floor} transform={`translate(${x},${y})`} className={[currentRoom === number ? 'selected' : '', brush ? 'editing' : ''].join(' ').trim()}>
+    return <g id={`${LS_PREFIX}${number}`} onClick={handleClick} data-floor={floor} transform={`translate(${x},${y})`} className={[currentRoom === number ? 'selected' : '', brush ? 'editing' : '', dragHandlers ? 'movable' : ''].filter(Boolean).join(' ')} {...dragHandlers}>
         {shape(shapeStyle)}
         {/* widest first, so each label shows as a band around the narrower ones drawn on top */}
         {outlines.map((o, i) => shape({

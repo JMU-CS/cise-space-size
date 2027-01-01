@@ -1,9 +1,13 @@
 import React, { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import './FloorPlanSVG.css';
+import type { ImageBox } from './types';
 
 interface FloorPlanSVGProps {
   children?: React.ReactNode;
   href?: string;
+  image?: ImageBox;
+  /** Controls shown over the top left corner of the plan. */
+  overlay?: React.ReactNode;
 }
 
 type ViewBox = { x: number; y: number; w: number; h: number };
@@ -22,7 +26,7 @@ const DRAG_THRESHOLD = 4;     // px of movement before a press becomes a pan ins
  * - dragging pans (a short press still clicks the room under it)
  * The view is kept when switching floors so the same area can be compared.
  */
-function FloorPlanSVG({ children, href = 'assets/jpg-src/FirstFloor.jpg' }: FloorPlanSVGProps) {
+function FloorPlanSVG({ children, href = 'assets/King_EnGeo_Floor1.png', image, overlay }: FloorPlanSVGProps) {
   const svgRef = useRef<SVGSVGElement>(null);
   const [view, setView] = useState<ViewBox>(HOME);
   // native listeners read the latest view from here
@@ -192,10 +196,11 @@ function FloorPlanSVG({ children, href = 'assets/jpg-src/FirstFloor.jpg' }: Floo
       >
         <g>
           <image
-            x="-0.5"
-            y="-0.5"
-            width={PLAN_W}
-            height={PLAN_H}
+            x={image?.x ?? -0.5}
+            y={image?.y ?? -0.5}
+            width={image?.width ?? PLAN_W}
+            height={image?.height ?? PLAN_H}
+            preserveAspectRatio="none"
             href={href}
           />
         </g>
@@ -203,6 +208,7 @@ function FloorPlanSVG({ children, href = 'assets/jpg-src/FirstFloor.jpg' }: Floo
           {children}
         </g>
       </svg>
+      {overlay}
       <div className="zoom-controls btn-group-vertical btn-group-sm" role="group" aria-label="Zoom">
         <button type="button" className="btn btn-light" onClick={() => zoomCenter(1.5)} aria-label="Zoom in">+</button>
         <button type="button" className="btn btn-light" onClick={() => zoomCenter(1 / 1.5)} aria-label="Zoom out">−</button>

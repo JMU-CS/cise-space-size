@@ -31,3 +31,9 @@
     min-width: 3.2em;
     border: 1px solid #ced4da;
 }
+
+.floorplan-viewport > .edit-bar {
+    position: absolute;
+    left: 10px;
+    top: 10px;
+}

@@ -66,7 +66,7 @@ function StoragePanel() {
                             <summary className="small">Also propose files ({github.attachments.length})</summary>
                             <p className="small text-muted mb-1">
                                 For example a newer floor plan image, or a <code>space.json</code> with updated room shapes
-                                (your steward and label edits are applied on top of it).
+                                (your edits are applied on top of it).
                             </p>
                             <input type="file" multiple className="form-control form-control-sm mb-1" aria-label="Choose files to propose"
                                 onChange={e => { if (e.target.files) s.addAttachments(e.target.files); e.target.value = ''; }} />
